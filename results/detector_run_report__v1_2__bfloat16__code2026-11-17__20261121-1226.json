@@ -1,0 +1,1280 @@
+{
+ "what": "Detector scores for dataset v1.2: Binoculars and Fast-DetectGPT from one pass of two models per text (texts of more than 512 tokens get a second pass over their first 512 tokens, as a check). No performance number is computed here.",
+ "run_tag": "v1_2__bfloat16__code2026-11-17__20261121-1226",
+ "started_utc": "2026-11-21T12:26:26+00:00",
+ "finished": true,
+ "notebook": "05b_run_detectors_v1_2.ipynb",
+ "code": {
+  "detectors_version": "2026-11-17",
+  "detectors_py_is_the_file_of_the_run_of_17_nov": true,
+  "detectors_py_sha256": "c9d01d57899e304f084ab240b7447f77e37a52f761cc190a939fb31617d067c3",
+  "official_reference_py_sha256": "f4f1293ccab43a6fa103ba262463b446c94568948f0f19d2574700083810284b",
+  "binoculars_commit": "c8ae2f90d50ee696418bc71d8d9e5020e5f9d7b8",
+  "fast_detect_gpt_commit": "971b05202bac2bb504d60c0ac0812fea7a8f7c82"
+ },
+ "dataset": {
+  "version": "v1.2",
+  "file": "dataset_v1_2.jsonl",
+  "sha256": "6e520fe3b489868b1248bafbb535c1364c3e4495160af229fe4e3fce30d0d506",
+  "n_texts": 4200,
+  "counts_language_split_class": [
+   [
+    "en",
+    "test",
+    "AI",
+    280
+   ],
+   [
+    "en",
+    "test",
+    "human",
+    280
+   ],
+   [
+    "en",
+    "train",
+    "AI",
+    280
+   ],
+   [
+    "en",
+    "train",
+    "human",
+    280
+   ],
+   [
+    "en",
+    "val",
+    "AI",
+    140
+   ],
+   [
+    "en",
+    "val",
+    "human",
+    140
+   ],
+   [
+    "nl",
+    "test",
+    "AI",
+    280
+   ],
+   [
+    "nl",
+    "test",
+    "human",
+    280
+   ],
+   [
+    "nl",
+    "train",
+    "AI",
+    280
+   ],
+   [
+    "nl",
+    "train",
+    "human",
+    280
+   ],
+   [
+    "nl",
+    "val",
+    "AI",
+    140
+   ],
+   [
+    "nl",
+    "val",
+    "human",
+    140
+   ],
+   [
+    "tr",
+    "test",
+    "AI",
+    280
+   ],
+   [
+    "tr",
+    "test",
+    "human",
+    280
+   ],
+   [
+    "tr",
+    "train",
+    "AI",
+    280
+   ],
+   [
+    "tr",
+    "train",
+    "human",
+    280
+   ],
+   [
+    "tr",
+    "val",
+    "AI",
+    140
+   ],
+   [
+    "tr",
+    "val",
+    "human",
+    140
+   ]
+  ]
+ },
+ "settings": {
+  "observer": "tiiuae/falcon-7b",
+  "performer": "tiiuae/falcon-7b-instruct",
+  "revisions_asked_for": {
+   "tiiuae/falcon-7b": "ec89142b67d748a1865ea4451372db8313ada0d8",
+   "tiiuae/falcon-7b-instruct": "8782b5c5d8c9290412416618f36a133653e85285"
+  },
+  "dtype": "bfloat16",
+  "max_tokens": 1024,
+  "official_binoculars_window_tokens": 512,
+  "words_window": 100,
+  "check_texts_per_cell": 3,
+  "score_arithmetic": "values per token in 32-bit numbers from the model outputs; sums in 64-bit",
+  "use_drive": false
+ },
+ "environment": {
+  "python": "3.13.16",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "numpy": "2.4.6",
+  "torch": "2.14.1+cu130",
+  "transformers": "5.22.1",
+  "tokenizers": "0.23.3",
+  "accelerate": "1.15.0",
+  "safetensors": "0.8.0",
+  "huggingface_hub": "1.33.0",
+  "scipy": "1.16.3",
+  "cuda_available": true,
+  "gpu": "NVIDIA A100-SXM4-80GB",
+  "gpu_memory_gb": 85.1,
+  "cuda": "13.0"
+ },
+ "tokens": {
+  "summary": {
+   "n_texts": 4200,
+   "max_tokens_seen": 1014,
+   "n_longer_than_max_tokens": 0,
+   "n_word_count_differs_from_dataset": 0,
+   "n_token_count_differs_from_dataset": 0,
+   "n_dataset_rows_with_token_count": 4200,
+   "n_fewer_than_window_words": 0,
+   "n_100w_cut_not_clean": 0,
+   "n_100w_cut_text_tokenises_differently": 0,
+   "n_tokenizers_disagree": 0,
+   "n_special_tokens_added": 0
+  },
+  "by_language_and_writer": [
+   {
+    "language": "en",
+    "writer": "gpt-4o-mini",
+    "n_texts": 350,
+    "tokens_median": 279.0,
+    "tokens_max": 326,
+    "n_over_512": 0
+   },
+   {
+    "language": "en",
+    "writer": "human",
+    "n_texts": 700,
+    "tokens_median": 293.0,
+    "tokens_max": 403,
+    "n_over_512": 0
+   },
+   {
+    "language": "en",
+    "writer": "llama-3-8b",
+    "n_texts": 350,
+    "tokens_median": 285.0,
+    "tokens_max": 404,
+    "n_over_512": 0
+   },
+   {
+    "language": "nl",
+    "writer": "gpt-4o-mini",
+    "n_texts": 350,
+    "tokens_median": 399.5,
+    "tokens_max": 515,
+    "n_over_512": 1
+   },
+   {
+    "language": "nl",
+    "writer": "human",
+    "n_texts": 700,
+    "tokens_median": 371.0,
+    "tokens_max": 511,
+    "n_over_512": 0
+   },
+   {
+    "language": "nl",
+    "writer": "llama-3-8b",
+    "n_texts": 350,
+    "tokens_median": 347.0,
+    "tokens_max": 467,
+    "n_over_512": 0
+   },
+   {
+    "language": "tr",
+    "writer": "gpt-4o-mini",
+    "n_texts": 350,
+    "tokens_median": 745.5,
+    "tokens_max": 915,
+    "n_over_512": 346
+   },
+   {
+    "language": "tr",
+    "writer": "human",
+    "n_texts": 700,
+    "tokens_median": 629.0,
+    "tokens_max": 1014,
+    "n_over_512": 539
+   },
+   {
+    "language": "tr",
+    "writer": "llama-3-8b",
+    "n_texts": 350,
+    "tokens_median": 547.5,
+    "tokens_max": 872,
+    "n_over_512": 222
+   }
+  ]
+ },
+ "models": {
+  "revisions_used": {
+   "tiiuae/falcon-7b": "ec89142b67d748a1865ea4451372db8313ada0d8",
+   "tiiuae/falcon-7b-instruct": "8782b5c5d8c9290412416618f36a133653e85285"
+  },
+  "how_the_version_is_known": {
+   "tiiuae/falcon-7b": "asked for by its commit id; that version lies in the download folder",
+   "tiiuae/falcon-7b-instruct": "asked for by its commit id; that version lies in the download folder"
+  },
+  "files_and_bytes": {
+   "tiiuae/falcon-7b": {
+    "config.json": 1048,
+    "generation_config.json": 117,
+    "model-00001-of-00002.safetensors": 9950994832,
+    "model-00002-of-00002.safetensors": 4483408144,
+    "model.safetensors.index.json": 17719,
+    "special_tokens_map.json": 281,
+    "tokenizer.json": 2734130,
+    "tokenizer_config.json": 287
+   },
+   "tiiuae/falcon-7b-instruct": {
+    "config.json": 1048,
+    "generation_config.json": 117,
+    "model-00001-of-00002.safetensors": 9950994832,
+    "model-00002-of-00002.safetensors": 4483408144,
+    "model.safetensors.index.json": 17719,
+    "special_tokens_map.json": 281,
+    "tokenizer.json": 2734130,
+    "tokenizer_config.json": 1132
+   }
+  },
+  "versions_in_the_download_folder": {
+   "tiiuae/falcon-7b": [
+    "ec89142b67d748a1865ea4451372db8313ada0d8"
+   ],
+   "tiiuae/falcon-7b-instruct": [
+    "8782b5c5d8c9290412416618f36a133653e85285"
+   ]
+  },
+  "seconds_to_load": 106.4,
+  "run_key": "43979239ed41"
+ },
+ "check_a_official_code": {
+  "n_texts": 36,
+  "all_same_tokens_as_official_call": true,
+  "binoculars_main_run_minus_official": {
+   "n": 36,
+   "largest": 0.010075762797530752,
+   "median": 0.003024430699991698
+  },
+  "binoculars_effect_of_16bit_arithmetic": {
+   "n": 36,
+   "largest": 0.010075762797530752,
+   "median": 0.002936947492294839
+  },
+  "binoculars_effect_of_reading_the_whole_text": {
+   "n": 36,
+   "largest": 0.0008920227821728188,
+   "median": 0.0
+  },
+  "binoculars_official_stored_minus_official": {
+   "n": 36,
+   "largest": 0.0,
+   "median": 0.0
+  },
+  "fastdetect_main_run_minus_official_function": {
+   "n": 36,
+   "largest": 3.6929774664962167e-06,
+   "median": 1.208997313817406e-06
+  },
+  "per_text": [
+   {
+    "text_id": "en_114276_h",
+    "language": "en",
+    "n_tokens": 276,
+    "same_tokens_as_official_call": true,
+    "binoculars_official": 1.0137931108474731,
+    "binoculars_main_run": 1.023868873645004,
+    "binoculars_official_stored": 1.0137931108474731,
+    "binoculars_32bit_on_cut_pass": 1.023868873645004,
+    "fastdetect_official_function": -0.4475337564945221,
+    "fastdetect_main_run": -0.44753537452731174
+   },
+   {
+    "text_id": "en_043122_h",
+    "language": "en",
+    "n_tokens": 316,
+    "same_tokens_as_official_call": true,
+    "binoculars_official": 0.9160839319229126,
+    "binoculars_main_run": 0.9190253828718852,
+    "binoculars_official_stored": 0.9160839319229126,
+    "binoculars_32bit_on_cut_pass": 0.9190253828718852,
+    "fastdetect_official_function": 1.5236470699310303,
+    "fastdetect_main_run": 1.5236468130808332
+   },
+   {
+    "text_id": "en_132234_h",
+    "language": "en",
+    "n_tokens": 305,
+    "same_tokens_as_official_call": true,
+    "binoculars_official": 0.9610389471054077,
+    "binoculars_main_run": 0.9619325791760629,
+    "binoculars_official_stored": 0.9610389471054077,
+    "binoculars_32bit_on_cut_pass": 0.9619325791760629,
+    "fastdetect_official_function": 0.8541128039360046,
+    "fastdetect_main_run": 0.8541130783269156
+   },
+   {
+    "text_id": "en_139073_h",
+    "language": "en",
+    "n_tokens": 255,
+    "same_tokens_as_official_call": true,
+    "binoculars_official": 1.0061349868774414,
+    "binoculars_main_run": 1.0102121621389564,
+    "binoculars_official_stored": 1.0061349868774414,
+    "binoculars_32bit_on_cut_pass": 1.0102121621389564,
+    "fastdetect_official_function": -0.24631229043006897,
+    "fastdetect_main_run": -0.24631414859972964
+   },
+   {
+    "text_id": "en_111476_h",
+    "language": "en",
+    "n_tokens": 285,
+    "same_tokens_as_official_call": true,
+    "binoculars_official": 0.9467455744743347,
+    "binoculars_main_run": 0.9539847667083017,
+    "binoculars_official_stored": 0.9467455744743347,
+    "binoculars_32bit_on_cut_pass": 0.9539847667083017,
+    "fastdetect_official_function": 0.9551992416381836,
+    "fastdetect_main_run": 0.9551974773864949
+   },
+   {
+    "text_id": "en_068608_h",
+    "language": "en",
+    "n_tokens": 307,
+    "same_tokens_as_official_call": true,
+    "binoculars_official": 0.9642857313156128,
+    "binoculars_main_run": 0.9650879688853558,
+    "binoculars_official_stored": 0.9642857313156128,
+    "binoculars_32bit_on_cut_pass": 0.9650879688853558,
+    "fastdetect_official_function": 0.755405604839325,
+    "fastdetect_main_run": 0.7554035561749584
+   },
+   {
+    "text_id": "en_070485_a",
+    "language": "en",
+    "n_tokens": 291,
+    "same_tokens_as_official_call": true,
+    "binoculars_official": 0.7708333134651184,
+    "binoculars_main_run": 0.7689300843786221,
+    "binoculars_official_stored": 0.7708333134651184,
+    "binoculars_32bit_on_cut_pass": 0.7689300843786221,
+    "fastdetect_official_function": 4.539342403411865,
+    "fastdetect_main_run": 4.5393421083066245
+   },
+   {
+    "text_id": "en_114716_a",
+    "language": "en",
+    "n_tokens": 231,
+    "same_tokens_as_official_call": true,
+    "binoculars_official": 0.8169934749603271,
+    "binoculars_main_run": 0.8191222712645518,
+    "binoculars_official_stored": 0.8169934749603271,
+    "binoculars_32bit_on_cut_pass": 0.8191222712645518,
+    "fastdetect_official_function": 3.1508288383483887,
+    "fastdetect_main_run": 3.150828099755025
+   },
+   {
+    "text_id": "en_053915_a",
+    "language": "en",
+    "n_tokens": 277,
+    "same_tokens_as_official_call": true,
+    "binoculars_official": 0.7745097875595093,
+    "binoculars_main_run": 0.7771629281899074,
+    "binoculars_official_stored": 0.7745097875595093,
+    "binoculars_32bit_on_cut_pass": 0.7771629281899074,
+    "fastdetect_official_function": 4.3435750007629395,
+    "fastdetect_main_run": 4.343573100212876
+   },
+   {
+    "text_id": "en_153511_a",
+    "language": "en",
+    "n_tokens": 236,
+    "same_tokens_as_official_call": true,
+    "binoculars_official": 0.7232704162597656,
+    "binoculars_main_run": 0.71846913496525,
+    "binoculars_official_stored": 0.7232704162597656,
+    "binoculars_32bit_on_cut_pass": 0.71846913496525,
+    "fastdetect_official_function": 5.167693138122559,
+    "fastdetect_main_run": 5.167691799413496
+   },
+   {
+    "text_id": "en_149050_a",
+    "language": "en",
+    "n_tokens": 284,
+    "same_tokens_as_official_call": true,
+    "binoculars_official": 0.7013422846794128,
+    "binoculars_main_run": 0.7027723220174485,
+    "binoculars_official_stored": 0.7013422846794128,
+    "binoculars_32bit_on_cut_pass": 0.7027723220174485,
+    "fastdetect_official_function": 6.1012043952941895,
+    "fastdetect_main_run": 6.1012041918941335
+   },
+   {
+    "text_id": "en_122204_a",
+    "language": "en",
+    "n_tokens": 305,
+    "same_tokens_as_official_call": true,
+    "binoculars_official": 0.6719745397567749,
+    "binoculars_main_run": 0.6719923062327406,
+    "binoculars_official_stored": 0.6719745397567749,
+    "binoculars_32bit_on_cut_pass": 0.6719923062327406,
+    "fastdetect_official_function": 6.762945175170898,
+    "fastdetect_main_run": 6.762945545869155
+   },
+   {
+    "text_id": "nl_nos085847_h",
+    "language": "nl",
+    "n_tokens": 395,
+    "same_tokens_as_official_call": true,
+    "binoculars_official": 0.9617224931716919,
+    "binoculars_main_run": 0.9577809679861551,
+    "binoculars_official_stored": 0.9617224931716919,
+    "binoculars_32bit_on_cut_pass": 0.9577809679861551,
+    "fastdetect_official_function": 1.2877253293991089,
+    "fastdetect_main_run": 1.287725656867582
+   },
+   {
+    "text_id": "nl_nos169785_h",
+    "language": "nl",
+    "n_tokens": 456,
+    "same_tokens_as_official_call": true,
+    "binoculars_official": 0.9766355156898499,
+    "binoculars_main_run": 0.9758544274688578,
+    "binoculars_official_stored": 0.9766355156898499,
+    "binoculars_32bit_on_cut_pass": 0.9758544274688578,
+    "fastdetect_official_function": 0.7912526726722717,
+    "fastdetect_main_run": 0.7912525332702708
+   },
+   {
+    "text_id": "nl_nos211926_h",
+    "language": "nl",
+    "n_tokens": 410,
+    "same_tokens_as_official_call": true,
+    "binoculars_official": 0.9449999928474426,
+    "binoculars_main_run": 0.9468944931344502,
+    "binoculars_official_stored": 0.9449999928474426,
+    "binoculars_32bit_on_cut_pass": 0.9468944931344502,
+    "fastdetect_official_function": 1.6090553998947144,
+    "fastdetect_main_run": 1.6090572734576527
+   },
+   {
+    "text_id": "nl_nos079847_h",
+    "language": "nl",
+    "n_tokens": 288,
+    "same_tokens_as_official_call": true,
+    "binoculars_official": 1.0,
+    "binoculars_main_run": 1.0028604532711938,
+    "binoculars_official_stored": 1.0,
+    "binoculars_32bit_on_cut_pass": 1.0028604532711938,
+    "fastdetect_official_function": -0.10094146430492401,
+    "fastdetect_main_run": -0.10094330078934496
+   },
+   {
+    "text_id": "nl_nos126707_h",
+    "language": "nl",
+    "n_tokens": 282,
+    "same_tokens_as_official_call": true,
+    "binoculars_official": 1.0,
+    "binoculars_main_run": 0.9939836749296359,
+    "binoculars_official_stored": 1.0,
+    "binoculars_32bit_on_cut_pass": 0.9939836749296359,
+    "fastdetect_official_function": 0.1714164763689041,
+    "fastdetect_main_run": 0.17141811669358883
+   },
+   {
+    "text_id": "nl_nos120257_h",
+    "language": "nl",
+    "n_tokens": 315,
+    "same_tokens_as_official_call": true,
+    "binoculars_official": 0.980861246585846,
+    "binoculars_main_run": 0.9774688474608481,
+    "binoculars_official_stored": 0.980861246585846,
+    "binoculars_32bit_on_cut_pass": 0.9774688474608481,
+    "fastdetect_official_function": 0.5911407470703125,
+    "fastdetect_main_run": 0.5911421644224693
+   },
+   {
+    "text_id": "nl_nos108814_a",
+    "language": "nl",
+    "n_tokens": 384,
+    "same_tokens_as_official_call": true,
+    "binoculars_official": 0.8933333158493042,
+    "binoculars_main_run": 0.8972003056242598,
+    "binoculars_official_stored": 0.8933333158493042,
+    "binoculars_32bit_on_cut_pass": 0.8972003056242598,
+    "fastdetect_official_function": 2.383125066757202,
+    "fastdetect_main_run": 2.383125459983875
+   },
+   {
+    "text_id": "nl_nos147633_a",
+    "language": "nl",
+    "n_tokens": 434,
+    "same_tokens_as_official_call": true,
+    "binoculars_official": 0.963350772857666,
+    "binoculars_main_run": 0.9544031112394666,
+    "binoculars_official_stored": 0.963350772857666,
+    "binoculars_32bit_on_cut_pass": 0.9544031112394666,
+    "fastdetect_official_function": 1.3572113513946533,
+    "fastdetect_main_run": 1.3572076651223994
+   },
+   {
+    "text_id": "nl_nos225847_a",
+    "language": "nl",
+    "n_tokens": 433,
+    "same_tokens_as_official_call": true,
+    "binoculars_official": 0.932584285736084,
+    "binoculars_main_run": 0.9418535981693655,
+    "binoculars_official_stored": 0.932584285736084,
+    "binoculars_32bit_on_cut_pass": 0.9418535981693655,
+    "fastdetect_official_function": 1.6790615320205688,
+    "fastdetect_main_run": 1.6790600330270362
+   },
+   {
+    "text_id": "nl_nos166148_a",
+    "language": "nl",
+    "n_tokens": 418,
+    "same_tokens_as_official_call": true,
+    "binoculars_official": 0.8700000047683716,
+    "binoculars_main_run": 0.8650011906903565,
+    "binoculars_official_stored": 0.8700000047683716,
+    "binoculars_32bit_on_cut_pass": 0.8650011906903565,
+    "fastdetect_official_function": 4.097691535949707,
+    "fastdetect_main_run": 4.097690465205088
+   },
+   {
+    "text_id": "nl_nos068279_a",
+    "language": "nl",
+    "n_tokens": 386,
+    "same_tokens_as_official_call": true,
+    "binoculars_official": 0.9404761791229248,
+    "binoculars_main_run": 0.9324916650721214,
+    "binoculars_official_stored": 0.9404761791229248,
+    "binoculars_32bit_on_cut_pass": 0.9324916650721214,
+    "fastdetect_official_function": 1.7358484268188477,
+    "fastdetect_main_run": 1.7358459247242495
+   },
+   {
+    "text_id": "nl_nos016862_a",
+    "language": "nl",
+    "n_tokens": 376,
+    "same_tokens_as_official_call": true,
+    "binoculars_official": 0.8477157354354858,
+    "binoculars_main_run": 0.8441440060019135,
+    "binoculars_official_stored": 0.8477157354354858,
+    "binoculars_32bit_on_cut_pass": 0.8441440060019135,
+    "fastdetect_official_function": 4.440488815307617,
+    "fastdetect_main_run": 4.440488390772857
+   },
+   {
+    "text_id": "tr_t000049_h",
+    "language": "tr",
+    "n_tokens": 692,
+    "same_tokens_as_official_call": true,
+    "binoculars_official": 0.96517413854599,
+    "binoculars_main_run": 0.969457243170752,
+    "binoculars_official_stored": 0.96517413854599,
+    "binoculars_32bit_on_cut_pass": 0.9696945656227869,
+    "fastdetect_official_function": 1.3718512058258057,
+    "fastdetect_main_run": 1.3718504068518818
+   },
+   {
+    "text_id": "tr_v001627_h",
+    "language": "tr",
+    "n_tokens": 728,
+    "same_tokens_as_official_call": true,
+    "binoculars_official": 0.9796954393386841,
+    "binoculars_main_run": 0.9786937948210166,
+    "binoculars_official_stored": 0.9796954393386841,
+    "binoculars_32bit_on_cut_pass": 0.9787523252328767,
+    "fastdetect_official_function": 0.1352500319480896,
+    "fastdetect_main_run": 0.13524969499296277
+   },
+   {
+    "text_id": "tr_t002161_h",
+    "language": "tr",
+    "n_tokens": 1014,
+    "same_tokens_as_official_call": true,
+    "binoculars_official": 0.9246575236320496,
+    "binoculars_main_run": 0.9289268474181105,
+    "binoculars_official_stored": 0.9246575236320496,
+    "binoculars_32bit_on_cut_pass": 0.9280348246359377,
+    "fastdetect_official_function": 2.3438072204589844,
+    "fastdetect_main_run": 2.343803527481518
+   },
+   {
+    "text_id": "tr_v002668_h",
+    "language": "tr",
+    "n_tokens": 506,
+    "same_tokens_as_official_call": true,
+    "binoculars_official": 0.9822485446929932,
+    "binoculars_main_run": 0.9824202110378981,
+    "binoculars_official_stored": 0.9822485446929932,
+    "binoculars_32bit_on_cut_pass": 0.9824202110378981,
+    "fastdetect_official_function": 0.5213845372200012,
+    "fastdetect_main_run": 0.5213851803045418
+   },
+   {
+    "text_id": "tr_t003678_h",
+    "language": "tr",
+    "n_tokens": 543,
+    "same_tokens_as_official_call": true,
+    "binoculars_official": 0.9850000143051147,
+    "binoculars_main_run": 0.9881074247561256,
+    "binoculars_official_stored": 0.9850000143051147,
+    "binoculars_32bit_on_cut_pass": 0.9879324583407318,
+    "fastdetect_official_function": 0.6563694477081299,
+    "fastdetect_main_run": 0.6563674112841701
+   },
+   {
+    "text_id": "tr_t000037_h",
+    "language": "tr",
+    "n_tokens": 431,
+    "same_tokens_as_official_call": true,
+    "binoculars_official": 0.9949238300323486,
+    "binoculars_main_run": 0.9957787816888781,
+    "binoculars_official_stored": 0.9949238300323486,
+    "binoculars_32bit_on_cut_pass": 0.9957787816888781,
+    "fastdetect_official_function": 0.12117648124694824,
+    "fastdetect_main_run": 0.12117574473232151
+   },
+   {
+    "text_id": "tr_t004855_a",
+    "language": "tr",
+    "n_tokens": 803,
+    "same_tokens_as_official_call": true,
+    "binoculars_official": 0.9408602118492126,
+    "binoculars_main_run": 0.9418489614932762,
+    "binoculars_official_stored": 0.9408602118492126,
+    "binoculars_32bit_on_cut_pass": 0.9421978351143176,
+    "fastdetect_official_function": 1.932387113571167,
+    "fastdetect_main_run": 1.9323861645086318
+   },
+   {
+    "text_id": "tr_v004830_a",
+    "language": "tr",
+    "n_tokens": 756,
+    "same_tokens_as_official_call": true,
+    "binoculars_official": 0.9682539701461792,
+    "binoculars_main_run": 0.9700377026416743,
+    "binoculars_official_stored": 0.9682539701461792,
+    "binoculars_32bit_on_cut_pass": 0.970141252563412,
+    "fastdetect_official_function": 1.3816511631011963,
+    "fastdetect_main_run": 1.3816544324870057
+   },
+   {
+    "text_id": "tr_t002416_a",
+    "language": "tr",
+    "n_tokens": 863,
+    "same_tokens_as_official_call": true,
+    "binoculars_official": 0.9375,
+    "binoculars_main_run": 0.9380145026151591,
+    "binoculars_official_stored": 0.9375,
+    "binoculars_32bit_on_cut_pass": 0.9377483227354428,
+    "fastdetect_official_function": 2.861981153488159,
+    "fastdetect_main_run": 2.8619796019819264
+   },
+   {
+    "text_id": "tr_v002564_a",
+    "language": "tr",
+    "n_tokens": 597,
+    "same_tokens_as_official_call": true,
+    "binoculars_official": 0.8481012582778931,
+    "binoculars_main_run": 0.8520456127113979,
+    "binoculars_official_stored": 0.8481012582778931,
+    "binoculars_32bit_on_cut_pass": 0.8519824911426519,
+    "fastdetect_official_function": 4.002072334289551,
+    "fastdetect_main_run": 4.002074657316529
+   },
+   {
+    "text_id": "tr_v002244_a",
+    "language": "tr",
+    "n_tokens": 663,
+    "same_tokens_as_official_call": true,
+    "binoculars_official": 0.889502763748169,
+    "binoculars_main_run": 0.893988063840597,
+    "binoculars_official_stored": 0.889502763748169,
+    "binoculars_32bit_on_cut_pass": 0.893606639030611,
+    "fastdetect_official_function": 4.585327625274658,
+    "fastdetect_main_run": 4.585327051883842
+   },
+   {
+    "text_id": "tr_v002335_a",
+    "language": "tr",
+    "n_tokens": 421,
+    "same_tokens_as_official_call": true,
+    "binoculars_official": 0.9101123809814453,
+    "binoculars_main_run": 0.9108351542134101,
+    "binoculars_official_stored": 0.9101123809814453,
+    "binoculars_32bit_on_cut_pass": 0.9108351542134101,
+    "fastdetect_official_function": 2.576493740081787,
+    "fastdetect_main_run": 2.576494819367352
+   }
+  ],
+  "check_texts_from_training_part_only": true,
+  "problems": [],
+  "notes": []
+ },
+ "run": {
+  "n_texts": 4200,
+  "n_resumed_from_interrupted_run": 0,
+  "seconds": 941.3
+ },
+ "score_sanity_all_texts_together": {
+  "binoculars_512": {
+   "n": 4200,
+   "n_not_finite": 0,
+   "smallest": 0.5588090359851395,
+   "largest": 1.197182778270351
+  },
+  "binoculars_full": {
+   "n": 4200,
+   "n_not_finite": 0,
+   "smallest": 0.5588090359851395,
+   "largest": 1.197182778270351
+  },
+  "binoculars_100w": {
+   "n": 4200,
+   "n_not_finite": 0,
+   "smallest": 0.5746504740327695,
+   "largest": 1.2440700931373436
+  },
+  "fastdetect_512": {
+   "n": 4200,
+   "n_not_finite": 0,
+   "smallest": -3.526941744268735,
+   "largest": 8.87517987931536
+  },
+  "fastdetect_full": {
+   "n": 4200,
+   "n_not_finite": 0,
+   "smallest": -3.526941744268735,
+   "largest": 8.87517987931536
+  },
+  "fastdetect_100w": {
+   "n": 4200,
+   "n_not_finite": 0,
+   "smallest": -3.4652657792265043,
+   "largest": 5.355695952422365
+  },
+  "binoculars_official_512": {
+   "n": 4200,
+   "n_not_finite": 0,
+   "smallest": 0.5625,
+   "largest": 1.2015503644943237
+  },
+  "binoculars_512_cut_pass": {
+   "n": 4200,
+   "n_not_finite": 0,
+   "smallest": 0.5588090359851395,
+   "largest": 1.197182778270351
+  },
+  "fastdetect_512_cut_pass": {
+   "n": 4200,
+   "n_not_finite": 0,
+   "smallest": -3.526941744268735,
+   "largest": 8.87517987931536
+  }
+ },
+ "agreement_all_texts_together": {
+  "binoculars_32bit_against_official_16bit_arithmetic": {
+   "n": 4200,
+   "largest_difference": 0.01454072005259155,
+   "median_difference": 0.002642246601159526,
+   "n_distinct_official_values": 2432,
+   "n_on_different_sides_of_threshold_f1": 35,
+   "n_on_different_sides_of_threshold_low_fpr": 19
+  },
+  "first_512_tokens_whole_text_read_against_only_512_read": {
+   "n_texts_longer_than_512_tokens": 1108,
+   "binoculars": {
+    "n": 1108,
+    "largest_difference": 0.0014487440805908136,
+    "median_difference": 0.0003021364056388087
+   },
+   "fastdetect": {
+    "n": 1108,
+    "largest_difference": 0.04926554887803758,
+    "median_difference": 0.01003175153998248
+   }
+  }
+ },
+ "finished_utc": "2026-11-21T12:44:48+00:00",
+ "outputs": {
+  "detector_scores__v1_2__bfloat16__code2026-11-17__20261121-1226.csv": "0e44c494366933bbb40f409f4432ecbf29a9829104e7a8c6ebfb56870060abfa",
+  "detector_token_values__v1_2__bfloat16__code2026-11-17__20261121-1226.npz": "0b2a83edc9452275db6d9b99c8cdd776711466adf3cf96be36db2e302352c793"
+ },
+ "columns": {
+  "binoculars_*": "Binoculars score; LOW means AI-generated. 512 = first 512 tokens (official window), full = whole text, 100w = first 100 words.",
+  "fastdetect_*": "Fast-DetectGPT criterion; HIGH means AI-generated. Same three windows; full is what the official script reads.",
+  "binoculars_official_512": "Exactly what the official code computes: a pass of its own over the text cut at 512 tokens, the official functions, arithmetic in the 16-bit format of the models.",
+  "*_512_cut_pass": "The 512-token score in 32-bit arithmetic from that pass over the cut text. For texts of at most 512 tokens it is the same number as *_512. A check that reading on changes nothing.",
+  "tokens_512 / tokens_100w": "Number of tokens inside the window."
+ },
+ "check_b_float16": {
+  "n_texts": 36,
+  "n_official_value_not_finite": 0,
+  "all_same_tokens_as_official_call": true,
+  "fastdetect_main_run_minus_official_float16": {
+   "n": 36,
+   "largest": 0.07789397700863177,
+   "median": 0.02405924109419172
+  },
+  "fastdetect_effect_of_model_format": {
+   "n": 36,
+   "largest": 0.03168163147336278,
+   "median": 0.0088799258782402
+  },
+  "fastdetect_effect_of_16bit_arithmetic": {
+   "n": 36,
+   "largest": 0.05340972682081091,
+   "median": 0.02469525812463797
+  },
+  "binoculars_effect_of_model_format": {
+   "n": 36,
+   "largest": 0.0011410813076774273,
+   "median": 0.0003224503036207138
+  },
+  "shipped_sigma_of_human_texts_for_scale": 0.952,
+  "per_text": [
+   {
+    "text_id": "en_114276_h",
+    "language": "en",
+    "n_tokens": 276,
+    "same_tokens_as_official_call": true,
+    "fastdetect_official_float16": -0.4775390625,
+    "fastdetect_32bit_on_float16_models": -0.44634094711231137,
+    "fastdetect_main_run": -0.44753537452731174,
+    "binoculars_32bit_on_float16_models_512": 1.02380416087454,
+    "binoculars_main_run_512": 1.023868873645004
+   },
+   {
+    "text_id": "en_043122_h",
+    "language": "en",
+    "n_tokens": 316,
+    "same_tokens_as_official_call": true,
+    "fastdetect_official_float16": 1.50390625,
+    "fastdetect_32bit_on_float16_models": 1.5304867759700043,
+    "fastdetect_main_run": 1.5236468130808332,
+    "binoculars_32bit_on_float16_models_512": 0.9186970809736407,
+    "binoculars_main_run_512": 0.9190253828718852
+   },
+   {
+    "text_id": "en_132234_h",
+    "language": "en",
+    "n_tokens": 305,
+    "same_tokens_as_official_call": true,
+    "fastdetect_official_float16": 0.84765625,
+    "fastdetect_32bit_on_float16_models": 0.8686021836194953,
+    "fastdetect_main_run": 0.8541130783269156,
+    "binoculars_32bit_on_float16_models_512": 0.9612881245755059,
+    "binoculars_main_run_512": 0.9619325791760629
+   },
+   {
+    "text_id": "en_139073_h",
+    "language": "en",
+    "n_tokens": 255,
+    "same_tokens_as_official_call": true,
+    "fastdetect_official_float16": -0.30615234375,
+    "fastdetect_32bit_on_float16_models": -0.2669725900005186,
+    "fastdetect_main_run": -0.24631414859972964,
+    "binoculars_32bit_on_float16_models_512": 1.0112665192119255,
+    "binoculars_main_run_512": 1.0102121621389564
+   },
+   {
+    "text_id": "en_111476_h",
+    "language": "en",
+    "n_tokens": 285,
+    "same_tokens_as_official_call": true,
+    "fastdetect_official_float16": 0.93603515625,
+    "fastdetect_32bit_on_float16_models": 0.9641180770853892,
+    "fastdetect_main_run": 0.9551974773864949,
+    "binoculars_32bit_on_float16_models_512": 0.9535847495242136,
+    "binoculars_main_run_512": 0.9539847667083017
+   },
+   {
+    "text_id": "en_068608_h",
+    "language": "en",
+    "n_tokens": 307,
+    "same_tokens_as_official_call": true,
+    "fastdetect_official_float16": 0.7216796875,
+    "fastdetect_32bit_on_float16_models": 0.7539793931973583,
+    "fastdetect_main_run": 0.7554035561749584,
+    "binoculars_32bit_on_float16_models_512": 0.9651218622269787,
+    "binoculars_main_run_512": 0.9650879688853558
+   },
+   {
+    "text_id": "en_070485_a",
+    "language": "en",
+    "n_tokens": 291,
+    "same_tokens_as_official_call": true,
+    "fastdetect_official_float16": 4.54296875,
+    "fastdetect_32bit_on_float16_models": 4.54627187473705,
+    "fastdetect_main_run": 4.5393421083066245,
+    "binoculars_32bit_on_float16_models_512": 0.7684236087936784,
+    "binoculars_main_run_512": 0.7689300843786221
+   },
+   {
+    "text_id": "en_114716_a",
+    "language": "en",
+    "n_tokens": 231,
+    "same_tokens_as_official_call": true,
+    "fastdetect_official_float16": 3.134765625,
+    "fastdetect_32bit_on_float16_models": 3.144837176490731,
+    "fastdetect_main_run": 3.150828099755025,
+    "binoculars_32bit_on_float16_models_512": 0.8194888305492278,
+    "binoculars_main_run_512": 0.8191222712645518
+   },
+   {
+    "text_id": "en_053915_a",
+    "language": "en",
+    "n_tokens": 277,
+    "same_tokens_as_official_call": true,
+    "fastdetect_official_float16": 4.328125,
+    "fastdetect_32bit_on_float16_models": 4.340069752141084,
+    "fastdetect_main_run": 4.343573100212876,
+    "binoculars_32bit_on_float16_models_512": 0.7771091834933065,
+    "binoculars_main_run_512": 0.7771629281899074
+   },
+   {
+    "text_id": "en_153511_a",
+    "language": "en",
+    "n_tokens": 236,
+    "same_tokens_as_official_call": true,
+    "fastdetect_official_float16": 5.15625,
+    "fastdetect_32bit_on_float16_models": 5.1499436881266405,
+    "fastdetect_main_run": 5.167691799413496,
+    "binoculars_32bit_on_float16_models_512": 0.7193118325194583,
+    "binoculars_main_run_512": 0.71846913496525
+   },
+   {
+    "text_id": "en_149050_a",
+    "language": "en",
+    "n_tokens": 284,
+    "same_tokens_as_official_call": true,
+    "fastdetect_official_float16": 6.109375,
+    "fastdetect_32bit_on_float16_models": 6.102120959802937,
+    "fastdetect_main_run": 6.1012041918941335,
+    "binoculars_32bit_on_float16_models_512": 0.7026237327460605,
+    "binoculars_main_run_512": 0.7027723220174485
+   },
+   {
+    "text_id": "en_122204_a",
+    "language": "en",
+    "n_tokens": 305,
+    "same_tokens_as_official_call": true,
+    "fastdetect_official_float16": 6.76171875,
+    "fastdetect_32bit_on_float16_models": 6.756478100018588,
+    "fastdetect_main_run": 6.762945545869155,
+    "binoculars_32bit_on_float16_models_512": 0.6722403793878804,
+    "binoculars_main_run_512": 0.6719923062327406
+   },
+   {
+    "text_id": "nl_nos085847_h",
+    "language": "nl",
+    "n_tokens": 395,
+    "same_tokens_as_official_call": true,
+    "fastdetect_official_float16": 1.2744140625,
+    "fastdetect_32bit_on_float16_models": 1.2889502215134443,
+    "fastdetect_main_run": 1.287725656867582,
+    "binoculars_32bit_on_float16_models_512": 0.9577062079283629,
+    "binoculars_main_run_512": 0.9577809679861551
+   },
+   {
+    "text_id": "nl_nos169785_h",
+    "language": "nl",
+    "n_tokens": 456,
+    "same_tokens_as_official_call": true,
+    "fastdetect_official_float16": 0.75537109375,
+    "fastdetect_32bit_on_float16_models": 0.7923196927855469,
+    "fastdetect_main_run": 0.7912525332702708,
+    "binoculars_32bit_on_float16_models_512": 0.9758313974063032,
+    "binoculars_main_run_512": 0.9758544274688578
+   },
+   {
+    "text_id": "nl_nos211926_h",
+    "language": "nl",
+    "n_tokens": 410,
+    "same_tokens_as_official_call": true,
+    "fastdetect_official_float16": 1.55859375,
+    "fastdetect_32bit_on_float16_models": 1.5936306598546774,
+    "fastdetect_main_run": 1.6090572734576527,
+    "binoculars_32bit_on_float16_models_512": 0.9473489722488996,
+    "binoculars_main_run_512": 0.9468944931344502
+   },
+   {
+    "text_id": "nl_nos079847_h",
+    "language": "nl",
+    "n_tokens": 288,
+    "same_tokens_as_official_call": true,
+    "fastdetect_official_float16": -0.11285400390625,
+    "fastdetect_32bit_on_float16_models": -0.08868839943081862,
+    "fastdetect_main_run": -0.10094330078934496,
+    "binoculars_32bit_on_float16_models_512": 1.002417377461532,
+    "binoculars_main_run_512": 1.0028604532711938
+   },
+   {
+    "text_id": "nl_nos126707_h",
+    "language": "nl",
+    "n_tokens": 282,
+    "same_tokens_as_official_call": true,
+    "fastdetect_official_float16": 0.1441650390625,
+    "fastdetect_32bit_on_float16_models": 0.1625788646360028,
+    "fastdetect_main_run": 0.17141811669358883,
+    "binoculars_32bit_on_float16_models_512": 0.9943090504439472,
+    "binoculars_main_run_512": 0.9939836749296359
+   },
+   {
+    "text_id": "nl_nos120257_h",
+    "language": "nl",
+    "n_tokens": 315,
+    "same_tokens_as_official_call": true,
+    "fastdetect_official_float16": 0.58203125,
+    "fastdetect_32bit_on_float16_models": 0.5932651337688754,
+    "fastdetect_main_run": 0.5911421644224693,
+    "binoculars_32bit_on_float16_models_512": 0.9773911286165988,
+    "binoculars_main_run_512": 0.9774688474608481
+   },
+   {
+    "text_id": "nl_nos108814_a",
+    "language": "nl",
+    "n_tokens": 384,
+    "same_tokens_as_official_call": true,
+    "fastdetect_official_float16": 2.328125,
+    "fastdetect_32bit_on_float16_models": 2.354194453029364,
+    "fastdetect_main_run": 2.383125459983875,
+    "binoculars_32bit_on_float16_models_512": 0.8983413869319372,
+    "binoculars_main_run_512": 0.8972003056242598
+   },
+   {
+    "text_id": "nl_nos147633_a",
+    "language": "nl",
+    "n_tokens": 434,
+    "same_tokens_as_official_call": true,
+    "fastdetect_official_float16": 1.3427734375,
+    "fastdetect_32bit_on_float16_models": 1.3593059461332408,
+    "fastdetect_main_run": 1.3572076651223994,
+    "binoculars_32bit_on_float16_models_512": 0.9542714204449632,
+    "binoculars_main_run_512": 0.9544031112394666
+   },
+   {
+    "text_id": "nl_nos225847_a",
+    "language": "nl",
+    "n_tokens": 433,
+    "same_tokens_as_official_call": true,
+    "fastdetect_official_float16": 1.638671875,
+    "fastdetect_32bit_on_float16_models": 1.6664138256211198,
+    "fastdetect_main_run": 1.6790600330270362,
+    "binoculars_32bit_on_float16_models_512": 0.9422243217653026,
+    "binoculars_main_run_512": 0.9418535981693655
+   },
+   {
+    "text_id": "nl_nos166148_a",
+    "language": "nl",
+    "n_tokens": 418,
+    "same_tokens_as_official_call": true,
+    "fastdetect_official_float16": 4.09375,
+    "fastdetect_32bit_on_float16_models": 4.105304061521429,
+    "fastdetect_main_run": 4.097690465205088,
+    "binoculars_32bit_on_float16_models_512": 0.8647264524353532,
+    "binoculars_main_run_512": 0.8650011906903565
+   },
+   {
+    "text_id": "nl_nos068279_a",
+    "language": "nl",
+    "n_tokens": 386,
+    "same_tokens_as_official_call": true,
+    "fastdetect_official_float16": 1.70703125,
+    "fastdetect_32bit_on_float16_models": 1.7362885895191176,
+    "fastdetect_main_run": 1.7358459247242495,
+    "binoculars_32bit_on_float16_models_512": 0.9324531611795058,
+    "binoculars_main_run_512": 0.9324916650721214
+   },
+   {
+    "text_id": "nl_nos016862_a",
+    "language": "nl",
+    "n_tokens": 376,
+    "same_tokens_as_official_call": true,
+    "fastdetect_official_float16": 4.43359375,
+    "fastdetect_32bit_on_float16_models": 4.441745844086753,
+    "fastdetect_main_run": 4.440488390772857,
+    "binoculars_32bit_on_float16_models_512": 0.8439987242531217,
+    "binoculars_main_run_512": 0.8441440060019135
+   },
+   {
+    "text_id": "tr_t000049_h",
+    "language": "tr",
+    "n_tokens": 692,
+    "same_tokens_as_official_call": true,
+    "fastdetect_official_float16": 1.357421875,
+    "fastdetect_32bit_on_float16_models": 1.3813487272190854,
+    "fastdetect_main_run": 1.3718504068518818,
+    "binoculars_32bit_on_float16_models_512": 0.9690916618102131,
+    "binoculars_main_run_512": 0.969457243170752
+   },
+   {
+    "text_id": "tr_v001627_h",
+    "language": "tr",
+    "n_tokens": 728,
+    "same_tokens_as_official_call": true,
+    "fastdetect_official_float16": 0.072021484375,
+    "fastdetect_32bit_on_float16_models": 0.11688699853193538,
+    "fastdetect_main_run": 0.13524969499296277,
+    "binoculars_32bit_on_float16_models_512": 0.9789069185678915,
+    "binoculars_main_run_512": 0.9786937948210166
+   },
+   {
+    "text_id": "tr_t002161_h",
+    "language": "tr",
+    "n_tokens": 1014,
+    "same_tokens_as_official_call": true,
+    "fastdetect_official_float16": 2.26953125,
+    "fastdetect_32bit_on_float16_models": 2.322940976820811,
+    "fastdetect_main_run": 2.343803527481518,
+    "binoculars_32bit_on_float16_models_512": 0.9288345329190844,
+    "binoculars_main_run_512": 0.9289268474181105
+   },
+   {
+    "text_id": "tr_v002668_h",
+    "language": "tr",
+    "n_tokens": 506,
+    "same_tokens_as_official_call": true,
+    "fastdetect_official_float16": 0.49609375,
+    "fastdetect_32bit_on_float16_models": 0.5264621735516607,
+    "fastdetect_main_run": 0.5213851803045418,
+    "binoculars_32bit_on_float16_models_512": 0.9822598134514039,
+    "binoculars_main_run_512": 0.9824202110378981
+   },
+   {
+    "text_id": "tr_t003678_h",
+    "language": "tr",
+    "n_tokens": 543,
+    "same_tokens_as_official_call": true,
+    "fastdetect_official_float16": 0.591796875,
+    "fastdetect_32bit_on_float16_models": 0.6313311702926914,
+    "fastdetect_main_run": 0.6563674112841701,
+    "binoculars_32bit_on_float16_models_512": 0.9886540483713444,
+    "binoculars_main_run_512": 0.9881074247561256
+   },
+   {
+    "text_id": "tr_t000037_h",
+    "language": "tr",
+    "n_tokens": 431,
+    "same_tokens_as_official_call": true,
+    "fastdetect_official_float16": 0.048858642578125,
+    "fastdetect_32bit_on_float16_models": 0.09600248507077708,
+    "fastdetect_main_run": 0.12117574473232151,
+    "binoculars_32bit_on_float16_models_512": 0.9965776227204846,
+    "binoculars_main_run_512": 0.9957787816888781
+   },
+   {
+    "text_id": "tr_t004855_a",
+    "language": "tr",
+    "n_tokens": 803,
+    "same_tokens_as_official_call": true,
+    "fastdetect_official_float16": 1.8544921875,
+    "fastdetect_32bit_on_float16_models": 1.9019897885774935,
+    "fastdetect_main_run": 1.9323861645086318,
+    "binoculars_32bit_on_float16_models_512": 0.9425198930209088,
+    "binoculars_main_run_512": 0.9418489614932762
+   },
+   {
+    "text_id": "tr_v004830_a",
+    "language": "tr",
+    "n_tokens": 756,
+    "same_tokens_as_official_call": true,
+    "fastdetect_official_float16": 1.3623046875,
+    "fastdetect_32bit_on_float16_models": 1.3740679142118108,
+    "fastdetect_main_run": 1.3816544324870057,
+    "binoculars_32bit_on_float16_models_512": 0.9703369760024068,
+    "binoculars_main_run_512": 0.9700377026416743
+   },
+   {
+    "text_id": "tr_t002416_a",
+    "language": "tr",
+    "n_tokens": 863,
+    "same_tokens_as_official_call": true,
+    "fastdetect_official_float16": 2.791015625,
+    "fastdetect_32bit_on_float16_models": 2.8378092925976364,
+    "fastdetect_main_run": 2.8619796019819264,
+    "binoculars_32bit_on_float16_models_512": 0.9383340277080892,
+    "binoculars_main_run_512": 0.9380145026151591
+   },
+   {
+    "text_id": "tr_v002564_a",
+    "language": "tr",
+    "n_tokens": 597,
+    "same_tokens_as_official_call": true,
+    "fastdetect_official_float16": 3.958984375,
+    "fastdetect_32bit_on_float16_models": 3.970393025843166,
+    "fastdetect_main_run": 4.002074657316529,
+    "binoculars_32bit_on_float16_models_512": 0.8529472404860058,
+    "binoculars_main_run_512": 0.8520456127113979
+   },
+   {
+    "text_id": "tr_v002244_a",
+    "language": "tr",
+    "n_tokens": 663,
+    "same_tokens_as_official_call": true,
+    "fastdetect_official_float16": 4.5625,
+    "fastdetect_32bit_on_float16_models": 4.574159659329029,
+    "fastdetect_main_run": 4.585327051883842,
+    "binoculars_32bit_on_float16_models_512": 0.8945463971285108,
+    "binoculars_main_run_512": 0.893988063840597
+   },
+   {
+    "text_id": "tr_v002335_a",
+    "language": "tr",
+    "n_tokens": 421,
+    "same_tokens_as_official_call": true,
+    "fastdetect_official_float16": 2.541015625,
+    "fastdetect_32bit_on_float16_models": 2.5662405367738446,
+    "fastdetect_main_run": 2.576494819367352,
+    "binoculars_32bit_on_float16_models_512": 0.9111360604737758,
+    "binoculars_main_run_512": 0.9108351542134101
+   }
+  ],
+  "seconds": 15.0
+ }
+}

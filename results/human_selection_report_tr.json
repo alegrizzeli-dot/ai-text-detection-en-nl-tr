@@ -1,0 +1,105 @@
+{
+ "articles": 10000,
+ "articles_per_part": {
+  "test": 5000,
+  "val": 5000
+ },
+ "empty": 0,
+ "outside_length_window": 5601,
+ "in_length_window": 4399,
+ "in_length_window_per_part": {
+  "test": 2186,
+  "val": 2213
+ },
+ "left_out_first_reason": {
+  "starts_in_capitals": 130,
+  "capitals_in_a_row": 812,
+  "space_inside_quotation_marks": 708,
+  "suffix_apart": 447,
+  "space_before_mark": 15,
+  "backslash": 8,
+  "broken_word": 88,
+  "web_address_or_at_sign": 23,
+  "asterisk_bullet_or_square_bracket": 40,
+  "column_first_person": 322,
+  "column_question_mark": 109,
+  "column_exclamation_mark": 44,
+  "column_three_dots": 57
+ },
+ "left_out": 2803,
+ "left_out_per_part": {
+  "test": 1395,
+  "val": 1408
+ },
+ "left_out_source_leftover": 2271,
+ "left_out_column_sign": 532,
+ "kept": 1596,
+ "kept_per_part": {
+  "test": 791,
+  "val": 805
+ },
+ "window_words": [
+  200,
+  600
+ ],
+ "rules_in_order": {
+  "starts_in_capitals": "the text starts with a word of five or more capitals (newspaper name with a glued headline, name of a column, place line; a long abbreviation such as BOTAŞ is caught as well)",
+  "capitals_in_a_row": "three or more words in capitals in a row, without a comma between them (a sub-heading inside the text)",
+  "space_inside_quotation_marks": "a double quotation mark with a space on both sides, or a space before a closing mark",
+  "suffix_apart": "a suffix that stands apart from its word (Kemal 'in; Ofluoğlu' nun); after a closing mark the words da, de, ya, ne, ki do not count",
+  "space_before_mark": "a space before a comma or a final mark",
+  "backslash": "a backslash (the characters \\n or \\t written out)",
+  "broken_word": "a free-standing small letter other than 'o' (a broken word); x between numbers and 'rent a car' do not count",
+  "web_address_or_at_sign": "http://, https://, www. or @",
+  "asterisk_bullet_or_square_bracket": "an asterisk, a bullet or a square bracket",
+  "column_first_person": "outside quotation marks: a first-person word (ben, bence, bana, benim, sanırım, doğrusu, yazımı ...) or verb form (-iyorum, -iyoruz, -eceğim)",
+  "column_question_mark": "outside quotation marks: a question mark",
+  "column_exclamation_mark": "outside quotation marks: an exclamation mark",
+  "column_three_dots": "outside quotation marks: three dots"
+ },
+ "rules_look_at": "the whole article in the form in which the build uses it: link notes and an opening place line removed, missing spaces put back, an unfinished last sentence dropped",
+ "selection": {
+  "language": "tr",
+  "source": "trnews-64",
+  "n_source": 1596,
+  "excluded_length": 0,
+  "excluded_caps_subheadings": 12,
+  "excluded_duplicates": 0,
+  "n_candidates": 1584,
+  "source_texts_with_language_tags": 0,
+  "n_sample": 700,
+  "n_reserve": 100,
+  "seed": 42,
+  "min_words": 200,
+  "max_words": 600
+ },
+ "drawn": {
+  "n": 800,
+  "per_role": {
+   "sample": 700,
+   "reserve": 100
+  },
+  "per_generator_in_sample": {
+   "gpt-4o-mini": 350,
+   "llama-3-8b": 350
+  },
+  "per_part": {
+   "val": 402,
+   "test": 398
+  }
+ },
+ "module_version": "2026-11-21",
+ "files": {
+  "test": {
+   "file": "trnews-64.test.raw",
+   "sha256": "de75b57b343db020c71ffb2398d582ffa70fd3b1d9e45e902a7a090795d82db2",
+   "articles": 5000
+  },
+  "val": {
+   "file": "trnews-64.val.raw",
+   "sha256": "724f23d7c5f75251b5adf4267d713d73e9393fc72f0276e4fed40cefff99bf95",
+   "articles": 5000
+  }
+ },
+ "archive_url": "https://zenodo.org/record/5180654/files/trnews-64.tar.bz2?download=1"
+}

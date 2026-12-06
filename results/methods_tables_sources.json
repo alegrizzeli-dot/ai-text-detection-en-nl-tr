@@ -1,0 +1,1585 @@
+{
+ "script": "2026-11-22",
+ "files": {
+  "R": {
+   "name": "dataset_report_v1_2.json",
+   "sha256": "2885ab9bf49ba401cf9a1de0034d8193fac22c47bbab5cde47876348fca312ae"
+  },
+  "NL": {
+   "name": "human_selection_report_nl.json",
+   "sha256": "3e2298d2a4c78d8b9569e2909425fd60583a7ca503016647644bc0b5e32a2d3c"
+  },
+  "TR": {
+   "name": "human_selection_report_tr.json",
+   "sha256": "95bf72af65cdda413e0e63e27176d8b5bcb0564d229cba723b447d06f90b61eb"
+  }
+ },
+ "english_column_of_table_1": "F23 of the project notes (selection report of 15 Nov 2026); compare with thesis/data/v1/generation_report.json",
+ "cells": [
+  {
+   "table": "table_1_selection_of_human_texts",
+   "row": 1,
+   "column": 2,
+   "shown": "150--600",
+   "sources": [
+    {
+     "file": "NL",
+     "path": "window_words"
+    }
+   ]
+  },
+  {
+   "table": "table_1_selection_of_human_texts",
+   "row": 1,
+   "column": 3,
+   "shown": "200--600",
+   "sources": [
+    {
+     "file": "TR",
+     "path": "window_words"
+    }
+   ]
+  },
+  {
+   "table": "table_1_selection_of_human_texts",
+   "row": 2,
+   "column": 1,
+   "shown": "1,297",
+   "sources": [
+    {
+     "file": "notes",
+     "path": "F23 of the project notes (selection report of 15 Nov 2026); compare with thesis/data/v1/generation_report.json",
+     "value": 1297
+    }
+   ]
+  },
+  {
+   "table": "table_1_selection_of_human_texts",
+   "row": 2,
+   "column": 2,
+   "shown": "237,861",
+   "sources": [
+    {
+     "file": "NL",
+     "path": "rows",
+     "decimals": 0,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_1_selection_of_human_texts",
+   "row": 2,
+   "column": 3,
+   "shown": "10,000",
+   "sources": [
+    {
+     "file": "TR",
+     "path": "articles",
+     "decimals": 0,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_1_selection_of_human_texts",
+   "row": 3,
+   "column": 1,
+   "shown": "224",
+   "sources": [
+    {
+     "file": "notes",
+     "path": "F23 of the project notes (selection report of 15 Nov 2026); compare with thesis/data/v1/generation_report.json",
+     "value": 224
+    }
+   ]
+  },
+  {
+   "table": "table_1_selection_of_human_texts",
+   "row": 3,
+   "column": 2,
+   "shown": "86,052",
+   "sources": [
+    {
+     "file": "NL",
+     "path": "empty",
+     "decimals": 0,
+     "scale": 1,
+     "summed": true
+    },
+    {
+     "file": "NL",
+     "path": "outside_length_window",
+     "decimals": 0,
+     "scale": 1,
+     "summed": true
+    }
+   ]
+  },
+  {
+   "table": "table_1_selection_of_human_texts",
+   "row": 3,
+   "column": 3,
+   "shown": "5,601",
+   "sources": [
+    {
+     "file": "TR",
+     "path": "empty",
+     "decimals": 0,
+     "scale": 1,
+     "summed": true
+    },
+    {
+     "file": "TR",
+     "path": "outside_length_window",
+     "decimals": 0,
+     "scale": 1,
+     "summed": true
+    }
+   ]
+  },
+  {
+   "table": "table_1_selection_of_human_texts",
+   "row": 4,
+   "column": 2,
+   "shown": "30,143",
+   "sources": [
+    {
+     "file": "NL",
+     "path": "left_out",
+     "decimals": 0,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_1_selection_of_human_texts",
+   "row": 4,
+   "column": 3,
+   "shown": "2,803",
+   "sources": [
+    {
+     "file": "TR",
+     "path": "left_out",
+     "decimals": 0,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_1_selection_of_human_texts",
+   "row": 5,
+   "column": 1,
+   "shown": "7",
+   "sources": [
+    {
+     "file": "notes",
+     "path": "F23 of the project notes (selection report of 15 Nov 2026); compare with thesis/data/v1/generation_report.json",
+     "value": 7
+    }
+   ]
+  },
+  {
+   "table": "table_1_selection_of_human_texts",
+   "row": 5,
+   "column": 2,
+   "shown": "56",
+   "sources": [
+    {
+     "file": "NL",
+     "path": "selection/excluded_caps_subheadings",
+     "decimals": 0,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_1_selection_of_human_texts",
+   "row": 5,
+   "column": 3,
+   "shown": "12",
+   "sources": [
+    {
+     "file": "TR",
+     "path": "selection/excluded_caps_subheadings",
+     "decimals": 0,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_1_selection_of_human_texts",
+   "row": 6,
+   "column": 1,
+   "shown": "0",
+   "sources": [
+    {
+     "file": "notes",
+     "path": "F23 of the project notes (selection report of 15 Nov 2026); compare with thesis/data/v1/generation_report.json",
+     "value": 0
+    }
+   ]
+  },
+  {
+   "table": "table_1_selection_of_human_texts",
+   "row": 6,
+   "column": 2,
+   "shown": "231",
+   "sources": [
+    {
+     "file": "NL",
+     "path": "selection/excluded_duplicates",
+     "decimals": 0,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_1_selection_of_human_texts",
+   "row": 6,
+   "column": 3,
+   "shown": "0",
+   "sources": [
+    {
+     "file": "TR",
+     "path": "selection/excluded_duplicates",
+     "decimals": 0,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_1_selection_of_human_texts",
+   "row": 7,
+   "column": 1,
+   "shown": "1,066",
+   "sources": [
+    {
+     "file": "notes",
+     "path": "F23 of the project notes (selection report of 15 Nov 2026); compare with thesis/data/v1/generation_report.json",
+     "value": 1066
+    }
+   ]
+  },
+  {
+   "table": "table_1_selection_of_human_texts",
+   "row": 7,
+   "column": 2,
+   "shown": "121,379",
+   "sources": [
+    {
+     "file": "NL",
+     "path": "selection/n_candidates",
+     "decimals": 0,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_1_selection_of_human_texts",
+   "row": 7,
+   "column": 3,
+   "shown": "1,584",
+   "sources": [
+    {
+     "file": "TR",
+     "path": "selection/n_candidates",
+     "decimals": 0,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_1_selection_of_human_texts",
+   "row": 8,
+   "column": 2,
+   "shown": "700 + 100",
+   "sources": [
+    {
+     "file": "NL",
+     "path": "selection/n_sample"
+    },
+    {
+     "file": "NL",
+     "path": "selection/n_reserve"
+    }
+   ]
+  },
+  {
+   "table": "table_1_selection_of_human_texts",
+   "row": 8,
+   "column": 3,
+   "shown": "700 + 100",
+   "sources": [
+    {
+     "file": "TR",
+     "path": "selection/n_sample"
+    },
+    {
+     "file": "TR",
+     "path": "selection/n_reserve"
+    }
+   ]
+  },
+  {
+   "table": "table_2_dataset_by_language_class_and_part",
+   "row": 0,
+   "column": 1,
+   "shown": "280",
+   "sources": [
+    {
+     "file": "R",
+     "path": "counts/en|train|human",
+     "decimals": 0,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_2_dataset_by_language_class_and_part",
+   "row": 0,
+   "column": 2,
+   "shown": "140",
+   "sources": [
+    {
+     "file": "R",
+     "path": "counts/en|val|human",
+     "decimals": 0,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_2_dataset_by_language_class_and_part",
+   "row": 0,
+   "column": 3,
+   "shown": "280",
+   "sources": [
+    {
+     "file": "R",
+     "path": "counts/en|test|human",
+     "decimals": 0,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_2_dataset_by_language_class_and_part",
+   "row": 0,
+   "column": 4,
+   "shown": "229.5",
+   "sources": [
+    {
+     "file": "R",
+     "path": "description/en|human/words_min_p5_median_p95_max/2",
+     "decimals": 1,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_2_dataset_by_language_class_and_part",
+   "row": 0,
+   "column": 5,
+   "shown": "21.2",
+   "sources": [
+    {
+     "file": "R",
+     "path": "description/en|human/words_per_sentence_median",
+     "decimals": 1,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_2_dataset_by_language_class_and_part",
+   "row": 0,
+   "column": 6,
+   "shown": "44.6",
+   "sources": [
+    {
+     "file": "R",
+     "path": "description/en|human/share_cut",
+     "decimals": 1,
+     "scale": 100
+    }
+   ]
+  },
+  {
+   "table": "table_2_dataset_by_language_class_and_part",
+   "row": 1,
+   "column": 1,
+   "shown": "140",
+   "sources": [
+    {
+     "file": "R",
+     "path": "counts/en|train|gpt-4o-mini",
+     "decimals": 0,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_2_dataset_by_language_class_and_part",
+   "row": 1,
+   "column": 2,
+   "shown": "70",
+   "sources": [
+    {
+     "file": "R",
+     "path": "counts/en|val|gpt-4o-mini",
+     "decimals": 0,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_2_dataset_by_language_class_and_part",
+   "row": 1,
+   "column": 3,
+   "shown": "140",
+   "sources": [
+    {
+     "file": "R",
+     "path": "counts/en|test|gpt-4o-mini",
+     "decimals": 0,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_2_dataset_by_language_class_and_part",
+   "row": 1,
+   "column": 4,
+   "shown": "231.0",
+   "sources": [
+    {
+     "file": "R",
+     "path": "description/en|gpt-4o-mini/words_min_p5_median_p95_max/2",
+     "decimals": 1,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_2_dataset_by_language_class_and_part",
+   "row": 1,
+   "column": 5,
+   "shown": "23.5",
+   "sources": [
+    {
+     "file": "R",
+     "path": "description/en|gpt-4o-mini/words_per_sentence_median",
+     "decimals": 1,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_2_dataset_by_language_class_and_part",
+   "row": 1,
+   "column": 6,
+   "shown": "100.0",
+   "sources": [
+    {
+     "file": "R",
+     "path": "description/en|gpt-4o-mini/share_cut",
+     "decimals": 1,
+     "scale": 100
+    }
+   ]
+  },
+  {
+   "table": "table_2_dataset_by_language_class_and_part",
+   "row": 2,
+   "column": 1,
+   "shown": "140",
+   "sources": [
+    {
+     "file": "R",
+     "path": "counts/en|train|llama-3-8b",
+     "decimals": 0,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_2_dataset_by_language_class_and_part",
+   "row": 2,
+   "column": 2,
+   "shown": "70",
+   "sources": [
+    {
+     "file": "R",
+     "path": "counts/en|val|llama-3-8b",
+     "decimals": 0,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_2_dataset_by_language_class_and_part",
+   "row": 2,
+   "column": 3,
+   "shown": "140",
+   "sources": [
+    {
+     "file": "R",
+     "path": "counts/en|test|llama-3-8b",
+     "decimals": 0,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_2_dataset_by_language_class_and_part",
+   "row": 2,
+   "column": 4,
+   "shown": "227.5",
+   "sources": [
+    {
+     "file": "R",
+     "path": "description/en|llama-3-8b/words_min_p5_median_p95_max/2",
+     "decimals": 1,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_2_dataset_by_language_class_and_part",
+   "row": 2,
+   "column": 5,
+   "shown": "24.3",
+   "sources": [
+    {
+     "file": "R",
+     "path": "description/en|llama-3-8b/words_per_sentence_median",
+     "decimals": 1,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_2_dataset_by_language_class_and_part",
+   "row": 2,
+   "column": 6,
+   "shown": "98.0",
+   "sources": [
+    {
+     "file": "R",
+     "path": "description/en|llama-3-8b/share_cut",
+     "decimals": 1,
+     "scale": 100
+    }
+   ]
+  },
+  {
+   "table": "table_2_dataset_by_language_class_and_part",
+   "row": 3,
+   "column": 1,
+   "shown": "280",
+   "sources": [
+    {
+     "file": "R",
+     "path": "counts/nl|train|human",
+     "decimals": 0,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_2_dataset_by_language_class_and_part",
+   "row": 3,
+   "column": 2,
+   "shown": "140",
+   "sources": [
+    {
+     "file": "R",
+     "path": "counts/nl|val|human",
+     "decimals": 0,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_2_dataset_by_language_class_and_part",
+   "row": 3,
+   "column": 3,
+   "shown": "280",
+   "sources": [
+    {
+     "file": "R",
+     "path": "counts/nl|test|human",
+     "decimals": 0,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_2_dataset_by_language_class_and_part",
+   "row": 3,
+   "column": 4,
+   "shown": "203.0",
+   "sources": [
+    {
+     "file": "R",
+     "path": "description/nl|human/words_min_p5_median_p95_max/2",
+     "decimals": 1,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_2_dataset_by_language_class_and_part",
+   "row": 3,
+   "column": 5,
+   "shown": "15.2",
+   "sources": [
+    {
+     "file": "R",
+     "path": "description/nl|human/words_per_sentence_median",
+     "decimals": 1,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_2_dataset_by_language_class_and_part",
+   "row": 3,
+   "column": 6,
+   "shown": "47.9",
+   "sources": [
+    {
+     "file": "R",
+     "path": "description/nl|human/share_cut",
+     "decimals": 1,
+     "scale": 100
+    }
+   ]
+  },
+  {
+   "table": "table_2_dataset_by_language_class_and_part",
+   "row": 4,
+   "column": 1,
+   "shown": "140",
+   "sources": [
+    {
+     "file": "R",
+     "path": "counts/nl|train|gpt-4o-mini",
+     "decimals": 0,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_2_dataset_by_language_class_and_part",
+   "row": 4,
+   "column": 2,
+   "shown": "70",
+   "sources": [
+    {
+     "file": "R",
+     "path": "counts/nl|val|gpt-4o-mini",
+     "decimals": 0,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_2_dataset_by_language_class_and_part",
+   "row": 4,
+   "column": 3,
+   "shown": "140",
+   "sources": [
+    {
+     "file": "R",
+     "path": "counts/nl|test|gpt-4o-mini",
+     "decimals": 0,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_2_dataset_by_language_class_and_part",
+   "row": 4,
+   "column": 4,
+   "shown": "219.0",
+   "sources": [
+    {
+     "file": "R",
+     "path": "description/nl|gpt-4o-mini/words_min_p5_median_p95_max/2",
+     "decimals": 1,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_2_dataset_by_language_class_and_part",
+   "row": 4,
+   "column": 5,
+   "shown": "20.9",
+   "sources": [
+    {
+     "file": "R",
+     "path": "description/nl|gpt-4o-mini/words_per_sentence_median",
+     "decimals": 1,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_2_dataset_by_language_class_and_part",
+   "row": 4,
+   "column": 6,
+   "shown": "96.9",
+   "sources": [
+    {
+     "file": "R",
+     "path": "description/nl|gpt-4o-mini/share_cut",
+     "decimals": 1,
+     "scale": 100
+    }
+   ]
+  },
+  {
+   "table": "table_2_dataset_by_language_class_and_part",
+   "row": 5,
+   "column": 1,
+   "shown": "140",
+   "sources": [
+    {
+     "file": "R",
+     "path": "counts/nl|train|llama-3-8b",
+     "decimals": 0,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_2_dataset_by_language_class_and_part",
+   "row": 5,
+   "column": 2,
+   "shown": "70",
+   "sources": [
+    {
+     "file": "R",
+     "path": "counts/nl|val|llama-3-8b",
+     "decimals": 0,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_2_dataset_by_language_class_and_part",
+   "row": 5,
+   "column": 3,
+   "shown": "140",
+   "sources": [
+    {
+     "file": "R",
+     "path": "counts/nl|test|llama-3-8b",
+     "decimals": 0,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_2_dataset_by_language_class_and_part",
+   "row": 5,
+   "column": 4,
+   "shown": "196.0",
+   "sources": [
+    {
+     "file": "R",
+     "path": "description/nl|llama-3-8b/words_min_p5_median_p95_max/2",
+     "decimals": 1,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_2_dataset_by_language_class_and_part",
+   "row": 5,
+   "column": 5,
+   "shown": "20.2",
+   "sources": [
+    {
+     "file": "R",
+     "path": "description/nl|llama-3-8b/words_per_sentence_median",
+     "decimals": 1,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_2_dataset_by_language_class_and_part",
+   "row": 5,
+   "column": 6,
+   "shown": "37.1",
+   "sources": [
+    {
+     "file": "R",
+     "path": "description/nl|llama-3-8b/share_cut",
+     "decimals": 1,
+     "scale": 100
+    }
+   ]
+  },
+  {
+   "table": "table_2_dataset_by_language_class_and_part",
+   "row": 6,
+   "column": 1,
+   "shown": "280",
+   "sources": [
+    {
+     "file": "R",
+     "path": "counts/tr|train|human",
+     "decimals": 0,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_2_dataset_by_language_class_and_part",
+   "row": 6,
+   "column": 2,
+   "shown": "140",
+   "sources": [
+    {
+     "file": "R",
+     "path": "counts/tr|val|human",
+     "decimals": 0,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_2_dataset_by_language_class_and_part",
+   "row": 6,
+   "column": 3,
+   "shown": "280",
+   "sources": [
+    {
+     "file": "R",
+     "path": "counts/tr|test|human",
+     "decimals": 0,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_2_dataset_by_language_class_and_part",
+   "row": 6,
+   "column": 4,
+   "shown": "169.0",
+   "sources": [
+    {
+     "file": "R",
+     "path": "description/tr|human/words_min_p5_median_p95_max/2",
+     "decimals": 1,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_2_dataset_by_language_class_and_part",
+   "row": 6,
+   "column": 5,
+   "shown": "19.6",
+   "sources": [
+    {
+     "file": "R",
+     "path": "description/tr|human/words_per_sentence_median",
+     "decimals": 1,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_2_dataset_by_language_class_and_part",
+   "row": 6,
+   "column": 6,
+   "shown": "97.9",
+   "sources": [
+    {
+     "file": "R",
+     "path": "description/tr|human/share_cut",
+     "decimals": 1,
+     "scale": 100
+    }
+   ]
+  },
+  {
+   "table": "table_2_dataset_by_language_class_and_part",
+   "row": 7,
+   "column": 1,
+   "shown": "140",
+   "sources": [
+    {
+     "file": "R",
+     "path": "counts/tr|train|gpt-4o-mini",
+     "decimals": 0,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_2_dataset_by_language_class_and_part",
+   "row": 7,
+   "column": 2,
+   "shown": "70",
+   "sources": [
+    {
+     "file": "R",
+     "path": "counts/tr|val|gpt-4o-mini",
+     "decimals": 0,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_2_dataset_by_language_class_and_part",
+   "row": 7,
+   "column": 3,
+   "shown": "140",
+   "sources": [
+    {
+     "file": "R",
+     "path": "counts/tr|test|gpt-4o-mini",
+     "decimals": 0,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_2_dataset_by_language_class_and_part",
+   "row": 7,
+   "column": 4,
+   "shown": "191.0",
+   "sources": [
+    {
+     "file": "R",
+     "path": "description/tr|gpt-4o-mini/words_min_p5_median_p95_max/2",
+     "decimals": 1,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_2_dataset_by_language_class_and_part",
+   "row": 7,
+   "column": 5,
+   "shown": "14.7",
+   "sources": [
+    {
+     "file": "R",
+     "path": "description/tr|gpt-4o-mini/words_per_sentence_median",
+     "decimals": 1,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_2_dataset_by_language_class_and_part",
+   "row": 7,
+   "column": 6,
+   "shown": "3.7",
+   "sources": [
+    {
+     "file": "R",
+     "path": "description/tr|gpt-4o-mini/share_cut",
+     "decimals": 1,
+     "scale": 100
+    }
+   ]
+  },
+  {
+   "table": "table_2_dataset_by_language_class_and_part",
+   "row": 8,
+   "column": 1,
+   "shown": "140",
+   "sources": [
+    {
+     "file": "R",
+     "path": "counts/tr|train|llama-3-8b",
+     "decimals": 0,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_2_dataset_by_language_class_and_part",
+   "row": 8,
+   "column": 2,
+   "shown": "70",
+   "sources": [
+    {
+     "file": "R",
+     "path": "counts/tr|val|llama-3-8b",
+     "decimals": 0,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_2_dataset_by_language_class_and_part",
+   "row": 8,
+   "column": 3,
+   "shown": "140",
+   "sources": [
+    {
+     "file": "R",
+     "path": "counts/tr|test|llama-3-8b",
+     "decimals": 0,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_2_dataset_by_language_class_and_part",
+   "row": 8,
+   "column": 4,
+   "shown": "138.0",
+   "sources": [
+    {
+     "file": "R",
+     "path": "description/tr|llama-3-8b/words_min_p5_median_p95_max/2",
+     "decimals": 1,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_2_dataset_by_language_class_and_part",
+   "row": 8,
+   "column": 5,
+   "shown": "12.9",
+   "sources": [
+    {
+     "file": "R",
+     "path": "description/tr|llama-3-8b/words_per_sentence_median",
+     "decimals": 1,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_2_dataset_by_language_class_and_part",
+   "row": 8,
+   "column": 6,
+   "shown": "2.6",
+   "sources": [
+    {
+     "file": "R",
+     "path": "description/tr|llama-3-8b/share_cut",
+     "decimals": 1,
+     "scale": 100
+    }
+   ]
+  },
+  {
+   "table": "table_3_falcon_tokens",
+   "row": 0,
+   "column": 1,
+   "shown": "293.0",
+   "sources": [
+    {
+     "file": "R",
+     "path": "description/en|human/falcon_tokens_median_p95_max/0",
+     "decimals": 1,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_3_falcon_tokens",
+   "row": 0,
+   "column": 2,
+   "shown": "403",
+   "sources": [
+    {
+     "file": "R",
+     "path": "description/en|human/falcon_tokens_median_p95_max/2",
+     "decimals": 0,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_3_falcon_tokens",
+   "row": 0,
+   "column": 3,
+   "shown": "1.28",
+   "sources": [
+    {
+     "file": "R",
+     "path": "description/en|human/falcon_tokens_per_word_median",
+     "decimals": 2,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_3_falcon_tokens",
+   "row": 0,
+   "column": 4,
+   "shown": "0.0",
+   "sources": [
+    {
+     "file": "R",
+     "path": "description/en|human/share_over_512_tokens",
+     "decimals": 1,
+     "scale": 100
+    }
+   ]
+  },
+  {
+   "table": "table_3_falcon_tokens",
+   "row": 1,
+   "column": 1,
+   "shown": "279.0",
+   "sources": [
+    {
+     "file": "R",
+     "path": "description/en|gpt-4o-mini/falcon_tokens_median_p95_max/0",
+     "decimals": 1,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_3_falcon_tokens",
+   "row": 1,
+   "column": 2,
+   "shown": "326",
+   "sources": [
+    {
+     "file": "R",
+     "path": "description/en|gpt-4o-mini/falcon_tokens_median_p95_max/2",
+     "decimals": 0,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_3_falcon_tokens",
+   "row": 1,
+   "column": 3,
+   "shown": "1.22",
+   "sources": [
+    {
+     "file": "R",
+     "path": "description/en|gpt-4o-mini/falcon_tokens_per_word_median",
+     "decimals": 2,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_3_falcon_tokens",
+   "row": 1,
+   "column": 4,
+   "shown": "0.0",
+   "sources": [
+    {
+     "file": "R",
+     "path": "description/en|gpt-4o-mini/share_over_512_tokens",
+     "decimals": 1,
+     "scale": 100
+    }
+   ]
+  },
+  {
+   "table": "table_3_falcon_tokens",
+   "row": 2,
+   "column": 1,
+   "shown": "285.0",
+   "sources": [
+    {
+     "file": "R",
+     "path": "description/en|llama-3-8b/falcon_tokens_median_p95_max/0",
+     "decimals": 1,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_3_falcon_tokens",
+   "row": 2,
+   "column": 2,
+   "shown": "404",
+   "sources": [
+    {
+     "file": "R",
+     "path": "description/en|llama-3-8b/falcon_tokens_median_p95_max/2",
+     "decimals": 0,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_3_falcon_tokens",
+   "row": 2,
+   "column": 3,
+   "shown": "1.26",
+   "sources": [
+    {
+     "file": "R",
+     "path": "description/en|llama-3-8b/falcon_tokens_per_word_median",
+     "decimals": 2,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_3_falcon_tokens",
+   "row": 2,
+   "column": 4,
+   "shown": "0.0",
+   "sources": [
+    {
+     "file": "R",
+     "path": "description/en|llama-3-8b/share_over_512_tokens",
+     "decimals": 1,
+     "scale": 100
+    }
+   ]
+  },
+  {
+   "table": "table_3_falcon_tokens",
+   "row": 3,
+   "column": 1,
+   "shown": "371.0",
+   "sources": [
+    {
+     "file": "R",
+     "path": "description/nl|human/falcon_tokens_median_p95_max/0",
+     "decimals": 1,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_3_falcon_tokens",
+   "row": 3,
+   "column": 2,
+   "shown": "511",
+   "sources": [
+    {
+     "file": "R",
+     "path": "description/nl|human/falcon_tokens_median_p95_max/2",
+     "decimals": 0,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_3_falcon_tokens",
+   "row": 3,
+   "column": 3,
+   "shown": "1.82",
+   "sources": [
+    {
+     "file": "R",
+     "path": "description/nl|human/falcon_tokens_per_word_median",
+     "decimals": 2,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_3_falcon_tokens",
+   "row": 3,
+   "column": 4,
+   "shown": "0.0",
+   "sources": [
+    {
+     "file": "R",
+     "path": "description/nl|human/share_over_512_tokens",
+     "decimals": 1,
+     "scale": 100
+    }
+   ]
+  },
+  {
+   "table": "table_3_falcon_tokens",
+   "row": 4,
+   "column": 1,
+   "shown": "399.5",
+   "sources": [
+    {
+     "file": "R",
+     "path": "description/nl|gpt-4o-mini/falcon_tokens_median_p95_max/0",
+     "decimals": 1,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_3_falcon_tokens",
+   "row": 4,
+   "column": 2,
+   "shown": "515",
+   "sources": [
+    {
+     "file": "R",
+     "path": "description/nl|gpt-4o-mini/falcon_tokens_median_p95_max/2",
+     "decimals": 0,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_3_falcon_tokens",
+   "row": 4,
+   "column": 3,
+   "shown": "1.85",
+   "sources": [
+    {
+     "file": "R",
+     "path": "description/nl|gpt-4o-mini/falcon_tokens_per_word_median",
+     "decimals": 2,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_3_falcon_tokens",
+   "row": 4,
+   "column": 4,
+   "shown": "0.3",
+   "sources": [
+    {
+     "file": "R",
+     "path": "description/nl|gpt-4o-mini/share_over_512_tokens",
+     "decimals": 1,
+     "scale": 100
+    }
+   ]
+  },
+  {
+   "table": "table_3_falcon_tokens",
+   "row": 5,
+   "column": 1,
+   "shown": "347.0",
+   "sources": [
+    {
+     "file": "R",
+     "path": "description/nl|llama-3-8b/falcon_tokens_median_p95_max/0",
+     "decimals": 1,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_3_falcon_tokens",
+   "row": 5,
+   "column": 2,
+   "shown": "467",
+   "sources": [
+    {
+     "file": "R",
+     "path": "description/nl|llama-3-8b/falcon_tokens_median_p95_max/2",
+     "decimals": 0,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_3_falcon_tokens",
+   "row": 5,
+   "column": 3,
+   "shown": "1.76",
+   "sources": [
+    {
+     "file": "R",
+     "path": "description/nl|llama-3-8b/falcon_tokens_per_word_median",
+     "decimals": 2,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_3_falcon_tokens",
+   "row": 5,
+   "column": 4,
+   "shown": "0.0",
+   "sources": [
+    {
+     "file": "R",
+     "path": "description/nl|llama-3-8b/share_over_512_tokens",
+     "decimals": 1,
+     "scale": 100
+    }
+   ]
+  },
+  {
+   "table": "table_3_falcon_tokens",
+   "row": 6,
+   "column": 1,
+   "shown": "629.0",
+   "sources": [
+    {
+     "file": "R",
+     "path": "description/tr|human/falcon_tokens_median_p95_max/0",
+     "decimals": 1,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_3_falcon_tokens",
+   "row": 6,
+   "column": 2,
+   "shown": "1,014",
+   "sources": [
+    {
+     "file": "R",
+     "path": "description/tr|human/falcon_tokens_median_p95_max/2",
+     "decimals": 0,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_3_falcon_tokens",
+   "row": 6,
+   "column": 3,
+   "shown": "3.75",
+   "sources": [
+    {
+     "file": "R",
+     "path": "description/tr|human/falcon_tokens_per_word_median",
+     "decimals": 2,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_3_falcon_tokens",
+   "row": 6,
+   "column": 4,
+   "shown": "77.0",
+   "sources": [
+    {
+     "file": "R",
+     "path": "description/tr|human/share_over_512_tokens",
+     "decimals": 1,
+     "scale": 100
+    }
+   ]
+  },
+  {
+   "table": "table_3_falcon_tokens",
+   "row": 7,
+   "column": 1,
+   "shown": "745.5",
+   "sources": [
+    {
+     "file": "R",
+     "path": "description/tr|gpt-4o-mini/falcon_tokens_median_p95_max/0",
+     "decimals": 1,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_3_falcon_tokens",
+   "row": 7,
+   "column": 2,
+   "shown": "915",
+   "sources": [
+    {
+     "file": "R",
+     "path": "description/tr|gpt-4o-mini/falcon_tokens_median_p95_max/2",
+     "decimals": 0,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_3_falcon_tokens",
+   "row": 7,
+   "column": 3,
+   "shown": "3.93",
+   "sources": [
+    {
+     "file": "R",
+     "path": "description/tr|gpt-4o-mini/falcon_tokens_per_word_median",
+     "decimals": 2,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_3_falcon_tokens",
+   "row": 7,
+   "column": 4,
+   "shown": "98.9",
+   "sources": [
+    {
+     "file": "R",
+     "path": "description/tr|gpt-4o-mini/share_over_512_tokens",
+     "decimals": 1,
+     "scale": 100
+    }
+   ]
+  },
+  {
+   "table": "table_3_falcon_tokens",
+   "row": 8,
+   "column": 1,
+   "shown": "547.5",
+   "sources": [
+    {
+     "file": "R",
+     "path": "description/tr|llama-3-8b/falcon_tokens_median_p95_max/0",
+     "decimals": 1,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_3_falcon_tokens",
+   "row": 8,
+   "column": 2,
+   "shown": "872",
+   "sources": [
+    {
+     "file": "R",
+     "path": "description/tr|llama-3-8b/falcon_tokens_median_p95_max/2",
+     "decimals": 0,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_3_falcon_tokens",
+   "row": 8,
+   "column": 3,
+   "shown": "3.92",
+   "sources": [
+    {
+     "file": "R",
+     "path": "description/tr|llama-3-8b/falcon_tokens_per_word_median",
+     "decimals": 2,
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "table": "table_3_falcon_tokens",
+   "row": 8,
+   "column": 4,
+   "shown": "63.4",
+   "sources": [
+    {
+     "file": "R",
+     "path": "description/tr|llama-3-8b/share_over_512_tokens",
+     "decimals": 1,
+     "scale": 100
+    }
+   ]
+  }
+ ]
+}

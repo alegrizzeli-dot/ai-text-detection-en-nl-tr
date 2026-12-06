@@ -1,0 +1,236 @@
+{
+  "first_pass_rejected": {
+    "en|gpt-4o-mini": 0,
+    "en|llama-3-8b": 1,
+    "nl|gpt-4o-mini": 0,
+    "nl|llama-3-8b": 1,
+    "tr|gpt-4o-mini": 0,
+    "tr|llama-3-8b": 90
+  },
+  "final": {
+    "en|headlines": {
+      "n": 760,
+      "cut_off": 0,
+      "words_median": 13.0
+    },
+    "en|gpt-4o-mini": {
+      "n": 380,
+      "ok": 380,
+      "problems": {},
+      "detected_languages": {
+        "en": 380
+      },
+      "finish_reasons": {
+        "stop": 150,
+        "length": 230
+      },
+      "words_min_median_max": [
+        297,
+        399.0,
+        441
+      ],
+      "had_markdown": 379,
+      "had_title_or_heading_lines": 300,
+      "tokens_out_median": 512.0,
+      "attempts": {
+        "0": 380,
+        "1": 0,
+        "2": 0
+      },
+      "ok_among_sample": 350
+    },
+    "en|llama-3-8b": {
+      "n": 380,
+      "ok": 379,
+      "problems": {
+        "too_short": 1,
+        "refusal_or_meta": 1
+      },
+      "detected_languages": {
+        "en": 380
+      },
+      "finish_reasons": {
+        "stop": 356,
+        "length": 24
+      },
+      "words_min_median_max": [
+        28,
+        342.0,
+        438
+      ],
+      "had_markdown": 11,
+      "had_title_or_heading_lines": 110,
+      "tokens_out_median": 421.0,
+      "attempts": {
+        "0": 379,
+        "1": 0,
+        "2": 1
+      },
+      "ok_among_sample": 350
+    },
+    "nl|headlines": {
+      "n": 760,
+      "cut_off": 0,
+      "words_median": 12.0
+    },
+    "nl|gpt-4o-mini": {
+      "n": 380,
+      "ok": 380,
+      "problems": {},
+      "detected_languages": {
+        "nl": 380
+      },
+      "finish_reasons": {
+        "stop": 243,
+        "length": 137
+      },
+      "words_min_median_max": [
+        218,
+        323.0,
+        388
+      ],
+      "had_markdown": 379,
+      "had_title_or_heading_lines": 321,
+      "tokens_out_median": 492.0,
+      "attempts": {
+        "0": 380,
+        "1": 0,
+        "2": 0
+      },
+      "ok_among_sample": 350
+    },
+    "nl|llama-3-8b": {
+      "n": 380,
+      "ok": 380,
+      "problems": {},
+      "detected_languages": {
+        "nl": 380
+      },
+      "finish_reasons": {
+        "stop": 302,
+        "length": 78
+      },
+      "words_min_median_max": [
+        145,
+        240.5,
+        323
+      ],
+      "had_markdown": 38,
+      "had_title_or_heading_lines": 241,
+      "tokens_out_median": 448.5,
+      "attempts": {
+        "0": 379,
+        "1": 1,
+        "2": 0
+      },
+      "ok_among_sample": 350
+    },
+    "tr|headlines": {
+      "n": 760,
+      "cut_off": 0,
+      "words_median": 10.0
+    },
+    "tr|gpt-4o-mini": {
+      "n": 380,
+      "ok": 380,
+      "problems": {},
+      "detected_languages": {
+        "tr": 380
+      },
+      "finish_reasons": {
+        "stop": 218,
+        "length": 162
+      },
+      "words_min_median_max": [
+        101,
+        200.0,
+        242
+      ],
+      "had_markdown": 362,
+      "had_title_or_heading_lines": 287,
+      "tokens_out_median": 493.5,
+      "attempts": {
+        "0": 380,
+        "1": 0,
+        "2": 0
+      },
+      "ok_among_sample": 350
+    },
+    "tr|llama-3-8b": {
+      "n": 380,
+      "ok": 370,
+      "problems": {
+        "repeated_sentence": 9,
+        "too_short": 1
+      },
+      "detected_languages": {
+        "tr": 380
+      },
+      "finish_reasons": {
+        "stop": 373,
+        "length": 7
+      },
+      "words_min_median_max": [
+        98,
+        145.0,
+        268
+      ],
+      "had_markdown": 0,
+      "had_title_or_heading_lines": 276,
+      "tokens_out_median": 347.0,
+      "attempts": {
+        "0": 290,
+        "1": 64,
+        "2": 26
+      },
+      "ok_among_sample": 343
+    }
+  },
+  "human_selection": {
+    "en": {
+      "language": "en",
+      "source": "MULTITuDEv3",
+      "n_source": 1297,
+      "excluded_length": 224,
+      "excluded_caps_subheadings": 7,
+      "excluded_duplicates": 0,
+      "n_candidates": 1066,
+      "source_texts_with_language_tags": 7,
+      "n_sample": 700,
+      "n_reserve": 100,
+      "seed": 42,
+      "min_words": 150,
+      "max_words": 600
+    },
+    "nl": {
+      "language": "nl",
+      "source": "MULTITuDEv3",
+      "n_source": 1299,
+      "excluded_length": 401,
+      "excluded_caps_subheadings": 33,
+      "excluded_duplicates": 0,
+      "n_candidates": 865,
+      "source_texts_with_language_tags": 653,
+      "n_sample": 700,
+      "n_reserve": 100,
+      "seed": 42,
+      "min_words": 150,
+      "max_words": 600
+    },
+    "tr": {
+      "language": "tr",
+      "source": "trnews-64/test",
+      "n_source": 5000,
+      "excluded_length": 2814,
+      "excluded_caps_subheadings": 325,
+      "excluded_duplicates": 0,
+      "n_candidates": 1861,
+      "source_texts_with_language_tags": 0,
+      "n_sample": 700,
+      "n_reserve": 100,
+      "seed": 42,
+      "min_words": 200,
+      "max_words": 600
+    }
+  }
+}

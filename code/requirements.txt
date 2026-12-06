@@ -1,0 +1,12 @@
+numpy
+pandas
+scikit-learn
+scipy
+matplotlib
+openai
+transformers
+accelerate
+torch
+huggingface_hub
+lingua-language-detector
+pytest

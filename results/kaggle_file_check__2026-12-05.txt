@@ -1,0 +1,19 @@
+The file of the Dutch collection as downloaded from Kaggle by Alexandros on Sat 5 Dec 2026
+(kaggle.com/datasets/maxscheijen/dutch-news-articles; DOI 10.34740/kaggle/ds/1013130).
+Typed by Claude from his two screenshots of Windows PowerShell (04:00 and 04:02); the folder path is left out.
+
+> Get-ChildItem *.csv | Select-Object Name, Length
+Name                    Length
+dutch-news-articles.csv 459286501
+
+> Get-FileHash *.csv -Algorithm SHA256
+Algorithm  Hash
+SHA256     D7F74837CCF586AE649076E24E6CB9F6A857930D155FE5467EC8FBA14B2908DD
+
+> python -c "import pandas as pd; d=pd.read_csv('dutch-news-articles.csv'); print(d.shape, list(d.columns)); c=[x for x in d.columns if 'date' in x.lower()][0]; s=d[c].astype(str); print(s.iloc[0], '|', s.min(), '|', s.max()); print('rows up to 2022-03-20 07:39:00:', int((s<='2022-03-20 07:39:00').sum()))"
+(255524, 5) ['datetime', 'title', 'content', 'category', 'url']
+2010-01-01 00:49:00 | 2010-01-01 00:49:00 | 2023-08-09 11:18:09
+rows up to 2022-03-20 07:39:00: 237785
+
+The Kaggle page on the same day (his screenshots): dutch-news-articles.csv (459.29 MB), 1 file, 5 columns;
+licence CC BY-NC-SA 4.0; expected update frequency: weekly; author Max Scheijen.

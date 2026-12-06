@@ -1,0 +1,124 @@
+{
+ "rows": 237861,
+ "empty": 31,
+ "outside_length_window": 86021,
+ "in_length_window": 151809,
+ "left_out_first_reason": {
+  "title_marks_briefing_or_media_item": 2179,
+  "opens_with_byline_or_greeting": 3734,
+  "no_final_mark_at_end": 4297,
+  "points_to_the_page": 3066,
+  "web_address_or_at_sign": 560,
+  "colon_before_new_sentence": 10684,
+  "subheading_candidate": 5623
+ },
+ "left_out": 30143,
+ "kept": 121666,
+ "kept_per_year": {
+  "2010": 3298,
+  "2011": 5209,
+  "2012": 8881,
+  "2013": 10862,
+  "2014": 12596,
+  "2015": 15051,
+  "2016": 15574,
+  "2017": 13796,
+  "2018": 11182,
+  "2019": 9015,
+  "2020": 7516,
+  "2021": 7383,
+  "2022": 1303
+ },
+ "kept_per_category": {
+  "Buitenland": 47890,
+  "Binnenland": 37495,
+  "Politiek": 12139,
+  "Economie": 10916,
+  "Regionaal nieuws": 8799,
+  "Koningshuis": 1481,
+  "Opmerkelijk": 1270,
+  "Cultuur & Media": 1060,
+  "Tech": 616
+ },
+ "window_words": [
+  150,
+  600
+ ],
+ "rules_in_order": {
+  "title_marks_briefing_or_media_item": "the title starts with Wekdienst, Video, In beeld or Live",
+  "opens_with_byline_or_greeting": "the text starts with 'Door ' (a byline in nearly all cases) or 'Goedemorgen'",
+  "no_final_mark_at_end": "the text does not end with . ! or ? (closing quotation marks or brackets may follow)",
+  "points_to_the_page": "bekijk, onderstaand..., hieronder, hierboven, klik..., lees ook/meer/hier/verder, zie ook/hier",
+  "web_address_or_at_sign": "http://, https://, www. or @",
+  "colon_before_new_sentence": "a colon directly before a capitalised word that does not open a quotation",
+  "subheading_candidate": "after a sentence end a label of one to four words, directly followed by a usual first word of a Dutch sentence (rough rule: also catches some ordinary sentences)"
+ },
+ "selection": {
+  "language": "nl",
+  "source": "NOS/dutch-news-articles",
+  "n_source": 121666,
+  "excluded_length": 0,
+  "excluded_caps_subheadings": 56,
+  "excluded_duplicates": 231,
+  "n_candidates": 121379,
+  "source_texts_with_language_tags": 2,
+  "n_sample": 700,
+  "n_reserve": 100,
+  "seed": 42,
+  "min_words": 150,
+  "max_words": 600
+ },
+ "drawn": {
+  "n": 800,
+  "per_role": {
+   "sample": 700,
+   "reserve": 100
+  },
+  "per_generator_in_sample": {
+   "gpt-4o-mini": 350,
+   "llama-3-8b": 350
+  },
+  "per_year": {
+   "2010": 20,
+   "2011": 33,
+   "2012": 67,
+   "2013": 70,
+   "2014": 94,
+   "2015": 92,
+   "2016": 90,
+   "2017": 86,
+   "2018": 81,
+   "2019": 56,
+   "2020": 42,
+   "2021": 58,
+   "2022": 11
+  },
+  "per_category": {
+   "Buitenland": 307,
+   "Binnenland": 263,
+   "Politiek": 84,
+   "Economie": 67,
+   "Regionaal nieuws": 55,
+   "Opmerkelijk": 11,
+   "Koningshuis": 6,
+   "Cultuur & Media": 5,
+   "Tech": 2
+  }
+ },
+ "module_version": "2026-11-20",
+ "nos_file": {
+  "sha256": "1e75f482327a4cb48483ccdc679eadfc0e70b3f0f8700132e83221bfc1e016b0",
+  "rows": 237861,
+  "columns": [
+   "datetime",
+   "title",
+   "content",
+   "category",
+   "url"
+  ],
+  "datetime_min": "2010-01-01 00:49:00",
+  "datetime_max": "2022-03-20 07:39:00",
+  "url": "https://huggingface.co/datasets/ebrigham/NOS-news/resolve/main/nos-news.csv",
+  "bytes": 414457874
+ }
+}

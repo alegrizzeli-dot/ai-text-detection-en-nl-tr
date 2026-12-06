@@ -1,0 +1,534 @@
+{
+ "what": "A check made after the test results were seen. It is not part of the evaluation plan and changes no planned number. Question: is the number of human test texts on or above a line set for 5% on the human training texts, in the division of the thesis, what other random divisions of the same pairs give? Only scores of the two zero-shot detectors on human texts are used.",
+ "made_after_the_test_results_were_seen": true,
+ "decided_on": "21 Nov 2026, 17:07",
+ "run_tag": "v1_2__20261121-1656",
+ "notebook": "07_check_five_percent_line.ipynb",
+ "started_utc": "2026-11-21T16:56:17+00:00",
+ "seconds": 15.0,
+ "dataset": {
+  "version": "v1.2",
+  "texts_in_the_scores_file": 4200,
+  "human_texts": {
+   "en": {
+    "train": 280,
+    "val": 140,
+    "test": 280
+   },
+   "nl": {
+    "train": 280,
+    "val": 140,
+    "test": 280
+   },
+   "tr": {
+    "train": 280,
+    "val": 140,
+    "test": 280
+   }
+  }
+ },
+ "scores": {
+  "file": "detector_scores__v1_2__bfloat16__code2026-11-17__20261121-1226.csv",
+  "sha256": "0e44c494366933bbb40f409f4432ecbf29a9829104e7a8c6ebfb56870060abfa"
+ },
+ "code": {
+  "package": "2026-11-21f",
+  "zip": "thesis_code_2026-11-21f.zip",
+  "evaluation": "2026-11-21b",
+  "line_check": "2026-11-21",
+  "sha256": {
+   "detectors.py": "c9d01d57899e304f084ab240b7447f77e37a52f761cc190a939fb31617d067c3",
+   "evalkit.py": "f0a572eb43cb8547c5d81286270a9578e4807c043f585121fffce3b25ffb5b6a",
+   "evaluation.py": "d0d18d0612c60d9ce2aaa8615648be9693993301255c2711cf494d3c3a7590eb",
+   "line_check.py": "9f934f8a966ac406a44393d3d768900793c5721d811e5b097ca936d8eb78b97c"
+  }
+ },
+ "versions": {
+  "python": "3.13.18",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3"
+ },
+ "settings": {
+  "N_DIVISIONS": 1000,
+  "FIRST_SEED": 1
+ },
+ "how_to_read": {
+  "line": "The lowest threshold that leaves at most 5% of the human training texts of a language on or above it (the rule of the evaluation, lines 'own_5'). Scores are turned so that higher means more like AI; Binoculars is minus its score.",
+  "above": "Human texts of a part whose score is on or above the line: texts the detector would call AI.",
+  "other_divisions": "The same pairs divided again by the rule of the dataset build with other seeds; in each one the line is set on the human training texts of that division. low and high are the 2.5th and 97.5th percentile of the counts.",
+  "share_at_least_as_high_as_frozen": "The share of the other divisions whose count is at least as high as in the division of the thesis.",
+  "not_included": "The stylometric baseline: its forest would have to be fitted again for every division."
+ },
+ "check": {
+  "target_false_positive_rate": 0.05,
+  "n_divisions": 1000,
+  "first_seed": 1,
+  "last_seed": 1001,
+  "frozen_seed": 42,
+  "the_frozen_seed_is_among_the_other_divisions": false,
+  "the_rule_with_the_frozen_seed_gives_the_frozen_division": true,
+  "human_texts": {
+   "en": {
+    "train": 280,
+    "val": 140,
+    "test": 280
+   },
+   "nl": {
+    "train": 280,
+    "val": 140,
+    "test": 280
+   },
+   "tr": {
+    "train": 280,
+    "val": 140,
+    "test": 280
+   }
+  },
+  "by_detector_and_language": {
+   "binoculars": {
+    "en": {
+     "line_in_the_frozen_division": -0.919025,
+     "training_texts_above_in_the_frozen_division": 14,
+     "val": {
+      "texts": 140,
+      "expected_above": 7.0,
+      "frozen_division": {
+       "above": 10,
+       "rate": 0.071429
+      },
+      "other_divisions": {
+       "mean_above": 6.966,
+       "mean_rate": 0.049757,
+       "low_above": 2.0,
+       "high_above": 13.025,
+       "low_rate": 0.014286,
+       "high_rate": 0.093036,
+       "lowest_above": 0,
+       "highest_above": 19,
+       "divisions_at_least_as_high_as_frozen": 200,
+       "share_at_least_as_high_as_frozen": 0.2
+      }
+     },
+     "test": {
+      "texts": 280,
+      "expected_above": 14.0,
+      "frozen_division": {
+       "above": 28,
+       "rate": 0.1
+      },
+      "other_divisions": {
+       "mean_above": 13.965,
+       "mean_rate": 0.049875,
+       "low_above": 5.0,
+       "high_above": 25.025,
+       "low_rate": 0.017857,
+       "high_rate": 0.089375,
+       "lowest_above": 1,
+       "highest_above": 34,
+       "divisions_at_least_as_high_as_frozen": 11,
+       "share_at_least_as_high_as_frozen": 0.011
+      }
+     }
+    },
+    "nl": {
+     "line_in_the_frozen_division": -0.934326,
+     "training_texts_above_in_the_frozen_division": 14,
+     "val": {
+      "texts": 140,
+      "expected_above": 7.0,
+      "frozen_division": {
+       "above": 10,
+       "rate": 0.071429
+      },
+      "other_divisions": {
+       "mean_above": 7.033,
+       "mean_rate": 0.050236,
+       "low_above": 2.0,
+       "high_above": 14.0,
+       "low_rate": 0.014286,
+       "high_rate": 0.1,
+       "lowest_above": 0,
+       "highest_above": 19,
+       "divisions_at_least_as_high_as_frozen": 206,
+       "share_at_least_as_high_as_frozen": 0.206
+      }
+     },
+     "test": {
+      "texts": 280,
+      "expected_above": 14.0,
+      "frozen_division": {
+       "above": 21,
+       "rate": 0.075
+      },
+      "other_divisions": {
+       "mean_above": 14.102,
+       "mean_rate": 0.050364,
+       "low_above": 5.0,
+       "high_above": 25.0,
+       "low_rate": 0.017857,
+       "high_rate": 0.089286,
+       "lowest_above": 1,
+       "highest_above": 40,
+       "divisions_at_least_as_high_as_frozen": 119,
+       "share_at_least_as_high_as_frozen": 0.119
+      }
+     }
+    },
+    "tr": {
+     "line_in_the_frozen_division": -0.927603,
+     "training_texts_above_in_the_frozen_division": 14,
+     "val": {
+      "texts": 140,
+      "expected_above": 7.0,
+      "frozen_division": {
+       "above": 8,
+       "rate": 0.057143
+      },
+      "other_divisions": {
+       "mean_above": 7.142,
+       "mean_rate": 0.051014,
+       "low_above": 2.0,
+       "high_above": 14.0,
+       "low_rate": 0.014286,
+       "high_rate": 0.1,
+       "lowest_above": 0,
+       "highest_above": 26,
+       "divisions_at_least_as_high_as_frozen": 425,
+       "share_at_least_as_high_as_frozen": 0.425
+      }
+     },
+     "test": {
+      "texts": 280,
+      "expected_above": 14.0,
+      "frozen_division": {
+       "above": 26,
+       "rate": 0.092857
+      },
+      "other_divisions": {
+       "mean_above": 14.133,
+       "mean_rate": 0.050475,
+       "low_above": 5.0,
+       "high_above": 26.0,
+       "low_rate": 0.017857,
+       "high_rate": 0.092857,
+       "lowest_above": 2,
+       "highest_above": 36,
+       "divisions_at_least_as_high_as_frozen": 28,
+       "share_at_least_as_high_as_frozen": 0.028
+      }
+     }
+    }
+   },
+   "fastdetect": {
+    "en": {
+     "line_in_the_frozen_division": 1.637406,
+     "training_texts_above_in_the_frozen_division": 14,
+     "val": {
+      "texts": 140,
+      "expected_above": 7.0,
+      "frozen_division": {
+       "above": 9,
+       "rate": 0.064286
+      },
+      "other_divisions": {
+       "mean_above": 7.068,
+       "mean_rate": 0.050486,
+       "low_above": 2.0,
+       "high_above": 14.0,
+       "low_rate": 0.014286,
+       "high_rate": 0.1,
+       "lowest_above": 0,
+       "highest_above": 20,
+       "divisions_at_least_as_high_as_frozen": 303,
+       "share_at_least_as_high_as_frozen": 0.303
+      }
+     },
+     "test": {
+      "texts": 280,
+      "expected_above": 14.0,
+      "frozen_division": {
+       "above": 21,
+       "rate": 0.075
+      },
+      "other_divisions": {
+       "mean_above": 13.996,
+       "mean_rate": 0.049986,
+       "low_above": 5.0,
+       "high_above": 26.0,
+       "low_rate": 0.017857,
+       "high_rate": 0.092857,
+       "lowest_above": 1,
+       "highest_above": 34,
+       "divisions_at_least_as_high_as_frozen": 106,
+       "share_at_least_as_high_as_frozen": 0.106
+      }
+     }
+    },
+    "nl": {
+     "line_in_the_frozen_division": 1.967616,
+     "training_texts_above_in_the_frozen_division": 14,
+     "val": {
+      "texts": 140,
+      "expected_above": 7.0,
+      "frozen_division": {
+       "above": 11,
+       "rate": 0.078571
+      },
+      "other_divisions": {
+       "mean_above": 6.84,
+       "mean_rate": 0.048857,
+       "low_above": 1.975,
+       "high_above": 13.0,
+       "low_rate": 0.014107,
+       "high_rate": 0.092857,
+       "lowest_above": 0,
+       "highest_above": 18,
+       "divisions_at_least_as_high_as_frozen": 147,
+       "share_at_least_as_high_as_frozen": 0.147
+      }
+     },
+     "test": {
+      "texts": 280,
+      "expected_above": 14.0,
+      "frozen_division": {
+       "above": 21,
+       "rate": 0.075
+      },
+      "other_divisions": {
+       "mean_above": 14.016,
+       "mean_rate": 0.050057,
+       "low_above": 5.0,
+       "high_above": 26.0,
+       "low_rate": 0.017857,
+       "high_rate": 0.092857,
+       "lowest_above": 2,
+       "highest_above": 37,
+       "divisions_at_least_as_high_as_frozen": 111,
+       "share_at_least_as_high_as_frozen": 0.111
+      }
+     }
+    },
+    "tr": {
+     "line_in_the_frozen_division": 2.775871,
+     "training_texts_above_in_the_frozen_division": 14,
+     "val": {
+      "texts": 140,
+      "expected_above": 7.0,
+      "frozen_division": {
+       "above": 8,
+       "rate": 0.057143
+      },
+      "other_divisions": {
+       "mean_above": 7.071,
+       "mean_rate": 0.050507,
+       "low_above": 2.0,
+       "high_above": 14.0,
+       "low_rate": 0.014286,
+       "high_rate": 0.1,
+       "lowest_above": 0,
+       "highest_above": 21,
+       "divisions_at_least_as_high_as_frozen": 418,
+       "share_at_least_as_high_as_frozen": 0.418
+      }
+     },
+     "test": {
+      "texts": 280,
+      "expected_above": 14.0,
+      "frozen_division": {
+       "above": 18,
+       "rate": 0.064286
+      },
+      "other_divisions": {
+       "mean_above": 14.276,
+       "mean_rate": 0.050986,
+       "low_above": 5.0,
+       "high_above": 25.0,
+       "low_rate": 0.017857,
+       "high_rate": 0.089286,
+       "lowest_above": 3,
+       "highest_above": 36,
+       "divisions_at_least_as_high_as_frozen": 254,
+       "share_at_least_as_high_as_frozen": 0.254
+      }
+     }
+    }
+   }
+  },
+  "three_languages_together": {
+   "binoculars": {
+    "val": {
+     "texts": 420,
+     "expected_above": 21.0,
+     "frozen_division": {
+      "above": 28,
+      "rate": 0.066667
+     },
+     "other_divisions": {
+      "mean_above": 21.141,
+      "mean_rate": 0.050336,
+      "low_above": 11.0,
+      "high_above": 32.025,
+      "low_rate": 0.02619,
+      "high_rate": 0.07625,
+      "lowest_above": 7,
+      "highest_above": 41,
+      "divisions_at_least_as_high_as_frozen": 116,
+      "share_at_least_as_high_as_frozen": 0.116
+     }
+    },
+    "test": {
+     "texts": 840,
+     "expected_above": 42.0,
+     "frozen_division": {
+      "above": 75,
+      "rate": 0.089286
+     },
+     "other_divisions": {
+      "mean_above": 42.2,
+      "mean_rate": 0.050238,
+      "low_above": 25.975,
+      "high_above": 61.0,
+      "low_rate": 0.030923,
+      "high_rate": 0.072619,
+      "lowest_above": 19,
+      "highest_above": 73,
+      "divisions_at_least_as_high_as_frozen": 0,
+      "share_at_least_as_high_as_frozen": 0.0
+     }
+    }
+   },
+   "fastdetect": {
+    "val": {
+     "texts": 420,
+     "expected_above": 21.0,
+     "frozen_division": {
+      "above": 28,
+      "rate": 0.066667
+     },
+     "other_divisions": {
+      "mean_above": 20.979,
+      "mean_rate": 0.04995,
+      "low_above": 11.0,
+      "high_above": 32.0,
+      "low_rate": 0.02619,
+      "high_rate": 0.07619,
+      "lowest_above": 7,
+      "highest_above": 43,
+      "divisions_at_least_as_high_as_frozen": 112,
+      "share_at_least_as_high_as_frozen": 0.112
+     }
+    },
+    "test": {
+     "texts": 840,
+     "expected_above": 42.0,
+     "frozen_division": {
+      "above": 60,
+      "rate": 0.071429
+     },
+     "other_divisions": {
+      "mean_above": 42.288,
+      "mean_rate": 0.050343,
+      "low_above": 26.0,
+      "high_above": 60.025,
+      "low_rate": 0.030952,
+      "high_rate": 0.071458,
+      "lowest_above": 19,
+      "highest_above": 77,
+      "divisions_at_least_as_high_as_frozen": 29,
+      "share_at_least_as_high_as_frozen": 0.029
+     }
+    }
+   }
+  },
+  "frozen_division_scores_of_human_texts": {
+   "binoculars": {
+    "en": {
+     "train": {
+      "median": -0.982868,
+      "percentile_95": -0.919247
+     },
+     "val": {
+      "median": -0.989662,
+      "percentile_95": -0.905135
+     },
+     "test": {
+      "median": -0.984064,
+      "percentile_95": -0.897946
+     }
+    },
+    "nl": {
+     "train": {
+      "median": -0.980511,
+      "percentile_95": -0.935216
+     },
+     "val": {
+      "median": -0.977757,
+      "percentile_95": -0.924799
+     },
+     "test": {
+      "median": -0.97639,
+      "percentile_95": -0.930144
+     }
+    },
+    "tr": {
+     "train": {
+      "median": -0.963551,
+      "percentile_95": -0.927669
+     },
+     "val": {
+      "median": -0.966014,
+      "percentile_95": -0.926783
+     },
+     "test": {
+      "median": -0.963545,
+      "percentile_95": -0.920333
+     }
+    }
+   },
+   "fastdetect": {
+    "en": {
+     "train": {
+      "median": 0.31704,
+      "percentile_95": 1.600974
+     },
+     "val": {
+      "median": 0.163437,
+      "percentile_95": 1.898115
+     },
+     "test": {
+      "median": 0.292648,
+      "percentile_95": 1.898224
+     }
+    },
+    "nl": {
+     "train": {
+      "median": 0.536208,
+      "percentile_95": 1.94931
+     },
+     "val": {
+      "median": 0.657533,
+      "percentile_95": 2.076722
+     },
+     "test": {
+      "median": 0.642973,
+      "percentile_95": 2.092472
+     }
+    },
+    "tr": {
+     "train": {
+      "median": 1.311564,
+      "percentile_95": 2.723095
+     },
+     "val": {
+      "median": 1.254497,
+      "percentile_95": 2.785707
+     },
+     "test": {
+      "median": 1.388236,
+      "percentile_95": 2.815504
+     }
+    }
+   }
+  }
+ }
+}
